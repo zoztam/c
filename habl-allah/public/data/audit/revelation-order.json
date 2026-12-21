@@ -1,0 +1,804 @@
+{
+ "rows": [
+  {
+   "surah": 1,
+   "tanzil": 5,
+   "qurancom": 5,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 2,
+   "tanzil": 87,
+   "qurancom": 87,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 3,
+   "tanzil": 89,
+   "qurancom": 89,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 4,
+   "tanzil": 92,
+   "qurancom": 92,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 5,
+   "tanzil": 112,
+   "qurancom": 112,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 6,
+   "tanzil": 55,
+   "qurancom": 55,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 7,
+   "tanzil": 39,
+   "qurancom": 39,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 8,
+   "tanzil": 88,
+   "qurancom": 88,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 9,
+   "tanzil": 113,
+   "qurancom": 113,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 10,
+   "tanzil": 51,
+   "qurancom": 51,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 11,
+   "tanzil": 52,
+   "qurancom": 52,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 12,
+   "tanzil": 53,
+   "qurancom": 53,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 13,
+   "tanzil": 96,
+   "qurancom": 96,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 14,
+   "tanzil": 72,
+   "qurancom": 72,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 15,
+   "tanzil": 54,
+   "qurancom": 54,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 16,
+   "tanzil": 70,
+   "qurancom": 70,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 17,
+   "tanzil": 50,
+   "qurancom": 50,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 18,
+   "tanzil": 69,
+   "qurancom": 69,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 19,
+   "tanzil": 44,
+   "qurancom": 44,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 20,
+   "tanzil": 45,
+   "qurancom": 45,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 21,
+   "tanzil": 73,
+   "qurancom": 73,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 22,
+   "tanzil": 103,
+   "qurancom": 103,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 23,
+   "tanzil": 74,
+   "qurancom": 74,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 24,
+   "tanzil": 102,
+   "qurancom": 102,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 25,
+   "tanzil": 42,
+   "qurancom": 42,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 26,
+   "tanzil": 47,
+   "qurancom": 47,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 27,
+   "tanzil": 48,
+   "qurancom": 48,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 28,
+   "tanzil": 49,
+   "qurancom": 49,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 29,
+   "tanzil": 85,
+   "qurancom": 85,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 30,
+   "tanzil": 84,
+   "qurancom": 84,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 31,
+   "tanzil": 57,
+   "qurancom": 57,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 32,
+   "tanzil": 75,
+   "qurancom": 75,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 33,
+   "tanzil": 90,
+   "qurancom": 90,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 34,
+   "tanzil": 58,
+   "qurancom": 58,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 35,
+   "tanzil": 43,
+   "qurancom": 43,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 36,
+   "tanzil": 41,
+   "qurancom": 41,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 37,
+   "tanzil": 56,
+   "qurancom": 56,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 38,
+   "tanzil": 38,
+   "qurancom": 38,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 39,
+   "tanzil": 59,
+   "qurancom": 59,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 40,
+   "tanzil": 60,
+   "qurancom": 60,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 41,
+   "tanzil": 61,
+   "qurancom": 61,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 42,
+   "tanzil": 62,
+   "qurancom": 62,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 43,
+   "tanzil": 63,
+   "qurancom": 63,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 44,
+   "tanzil": 64,
+   "qurancom": 64,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 45,
+   "tanzil": 65,
+   "qurancom": 65,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 46,
+   "tanzil": 66,
+   "qurancom": 66,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 47,
+   "tanzil": 95,
+   "qurancom": 95,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 48,
+   "tanzil": 111,
+   "qurancom": 111,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 49,
+   "tanzil": 106,
+   "qurancom": 106,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 50,
+   "tanzil": 34,
+   "qurancom": 34,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 51,
+   "tanzil": 67,
+   "qurancom": 67,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 52,
+   "tanzil": 76,
+   "qurancom": 76,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 53,
+   "tanzil": 23,
+   "qurancom": 23,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 54,
+   "tanzil": 37,
+   "qurancom": 37,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 55,
+   "tanzil": 97,
+   "qurancom": 97,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 56,
+   "tanzil": 46,
+   "qurancom": 46,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 57,
+   "tanzil": 94,
+   "qurancom": 94,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 58,
+   "tanzil": 105,
+   "qurancom": 105,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 59,
+   "tanzil": 101,
+   "qurancom": 101,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 60,
+   "tanzil": 91,
+   "qurancom": 91,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 61,
+   "tanzil": 109,
+   "qurancom": 109,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 62,
+   "tanzil": 110,
+   "qurancom": 110,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 63,
+   "tanzil": 104,
+   "qurancom": 104,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 64,
+   "tanzil": 108,
+   "qurancom": 108,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 65,
+   "tanzil": 99,
+   "qurancom": 99,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 66,
+   "tanzil": 107,
+   "qurancom": 107,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 67,
+   "tanzil": 77,
+   "qurancom": 77,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 68,
+   "tanzil": 2,
+   "qurancom": 2,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 69,
+   "tanzil": 78,
+   "qurancom": 78,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 70,
+   "tanzil": 79,
+   "qurancom": 79,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 71,
+   "tanzil": 71,
+   "qurancom": 71,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 72,
+   "tanzil": 40,
+   "qurancom": 40,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 73,
+   "tanzil": 3,
+   "qurancom": 3,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 74,
+   "tanzil": 4,
+   "qurancom": 4,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 75,
+   "tanzil": 31,
+   "qurancom": 31,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 76,
+   "tanzil": 98,
+   "qurancom": 98,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 77,
+   "tanzil": 33,
+   "qurancom": 33,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 78,
+   "tanzil": 80,
+   "qurancom": 80,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 79,
+   "tanzil": 81,
+   "qurancom": 81,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 80,
+   "tanzil": 24,
+   "qurancom": 24,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 81,
+   "tanzil": 7,
+   "qurancom": 7,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 82,
+   "tanzil": 82,
+   "qurancom": 82,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 83,
+   "tanzil": 86,
+   "qurancom": 86,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 84,
+   "tanzil": 83,
+   "qurancom": 83,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 85,
+   "tanzil": 27,
+   "qurancom": 27,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 86,
+   "tanzil": 36,
+   "qurancom": 36,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 87,
+   "tanzil": 8,
+   "qurancom": 8,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 88,
+   "tanzil": 68,
+   "qurancom": 68,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 89,
+   "tanzil": 10,
+   "qurancom": 10,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 90,
+   "tanzil": 35,
+   "qurancom": 35,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 91,
+   "tanzil": 26,
+   "qurancom": 26,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 92,
+   "tanzil": 9,
+   "qurancom": 9,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 93,
+   "tanzil": 11,
+   "qurancom": 11,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 94,
+   "tanzil": 12,
+   "qurancom": 12,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 95,
+   "tanzil": 28,
+   "qurancom": 28,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 96,
+   "tanzil": 1,
+   "qurancom": 1,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 97,
+   "tanzil": 25,
+   "qurancom": 25,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 98,
+   "tanzil": 100,
+   "qurancom": 100,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 99,
+   "tanzil": 93,
+   "qurancom": 93,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 100,
+   "tanzil": 14,
+   "qurancom": 14,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 101,
+   "tanzil": 30,
+   "qurancom": 30,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 102,
+   "tanzil": 16,
+   "qurancom": 16,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 103,
+   "tanzil": 13,
+   "qurancom": 13,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 104,
+   "tanzil": 32,
+   "qurancom": 32,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 105,
+   "tanzil": 19,
+   "qurancom": 19,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 106,
+   "tanzil": 29,
+   "qurancom": 29,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 107,
+   "tanzil": 17,
+   "qurancom": 17,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 108,
+   "tanzil": 15,
+   "qurancom": 15,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 109,
+   "tanzil": 18,
+   "qurancom": 18,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 110,
+   "tanzil": 114,
+   "qurancom": 114,
+   "place_tanzil": "madinah",
+   "place_qurancom": "madinah"
+  },
+  {
+   "surah": 111,
+   "tanzil": 6,
+   "qurancom": 6,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 112,
+   "tanzil": 22,
+   "qurancom": 22,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 113,
+   "tanzil": 20,
+   "qurancom": 20,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  },
+  {
+   "surah": 114,
+   "tanzil": 21,
+   "qurancom": 21,
+   "place_tanzil": "makkah",
+   "place_qurancom": "makkah"
+  }
+ ],
+ "order_differences": [],
+ "place_differences": []
+}

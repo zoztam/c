@@ -1,0 +1,32 @@
+{
+ "ibn-kathir": {
+  "verified": 3822,
+  "unverified": 1019,
+  "bad_number": 6,
+  "self": 12
+ },
+ "tabari": {
+  "verified": 1044,
+  "unverified": 723,
+  "bad_number": 2,
+  "self": 2
+ },
+ "baghawi": {
+  "verified": 368,
+  "unverified": 649,
+  "bad_number": 4,
+  "self": 5
+ },
+ "qurtubi": {
+  "verified": 959,
+  "unverified": 2491,
+  "bad_number": 149,
+  "self": 48
+ },
+ "adwa": {
+  "verified": 10033,
+  "unverified": 3800,
+  "bad_number": 57,
+  "self": 959
+ }
+}

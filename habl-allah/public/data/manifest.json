@@ -1,0 +1,309 @@
+{
+ "built": "2026-12-21T12:06:25Z",
+ "code_commit": "011ea54",
+ "motto": {
+  "s": 3,
+  "a": 103,
+  "text": "وَٱعۡتَصِمُواْ بِحَبۡلِ ٱللَّهِ جَمِيعٗا وَلَا تَفَرَّقُواْۚ",
+  "full": "وَٱعۡتَصِمُواْ بِحَبۡلِ ٱللَّهِ جَمِيعٗا وَلَا تَفَرَّقُواْۚ وَٱذۡكُرُواْ نِعۡمَتَ ٱللَّهِ عَلَيۡكُمۡ إِذۡ كُنتُمۡ أَعۡدَآءٗ فَأَلَّفَ بَيۡنَ قُلُوبِكُمۡ فَأَصۡبَحۡتُم بِنِعۡمَتِهِۦٓ إِخۡوَٰنٗا وَكُنتُمۡ عَلَىٰ شَفَا حُفۡرَةٖ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنۡهَاۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمۡ ءَايَٰتِهِۦ لَعَلَّكُمۡ تَهۡتَدُونَ ١٠٣"
+ },
+ "hijra": {
+  "order": 87,
+  "clean": true
+ },
+ "sources": [
+  {
+   "id": "kfgqpc-hafs",
+   "role": "primary",
+   "kind": "quran-text",
+   "title_ar": "نص المصحف برواية حفص عن عاصم – مجمع الملك فهد لطباعة المصحف الشريف (الإصدار 18)",
+   "title_en": "KFGQPC Uthmanic Hafs text, version 18",
+   "publisher": "King Fahd Glorious Quran Printing Complex (qurancomplex.gov.sa)",
+   "mirror": "https://github.com/thetruetruth/quran-data-kfgqpc",
+   "pin": {
+    "type": "git-commit",
+    "value": "281dbbe8eed1370daa5a023b6cd81655cbfd6473"
+   },
+   "license": "KFGQPC terms of use (qurancomplex.gov.sa): free use, the Quran text must not be altered. The mirror repository has no license file of its own.",
+   "files": [
+    {
+     "path": "hafs/data/hafsData_v18.json"
+    },
+    {
+     "path": "hafs/README.md"
+    },
+    {
+     "path": "hafs/font/hafs.18.woff2"
+    },
+    {
+     "path": "README.md"
+    }
+   ],
+   "url_template": "https://raw.githubusercontent.com/thetruetruth/quran-data-kfgqpc/{pin}/{path}",
+   "locked_files": 4,
+   "locked_bytes": 3678303
+  },
+  {
+   "id": "tanzil-simple",
+   "role": "cross-check",
+   "kind": "quran-text",
+   "title_ar": "نص المصحف (إملائي مبسط) – مشروع تنزيل",
+   "title_en": "Tanzil 'simple' Quran text (via alquran.cloud, mirrored by fawazahmed0/quran-api)",
+   "publisher": "Tanzil Project (tanzil.net)",
+   "mirror": "https://github.com/fawazahmed0/quran-api",
+   "pin": {
+    "type": "git-commit",
+    "value": "93e6f64925ae76273520d636fcaaf061129f2316"
+   },
+   "license": "Tanzil text: CC BY 3.0, verbatim copying only. Mirror: Unlicense.",
+   "files": [
+    {
+     "path": "editions/ara-quransimple.json"
+    }
+   ],
+   "url_template": "https://raw.githubusercontent.com/fawazahmed0/quran-api/{pin}/{path}",
+   "locked_files": 1,
+   "locked_bytes": 1912135
+  },
+  {
+   "id": "quranacademy-uthmani",
+   "role": "cross-check",
+   "kind": "quran-text",
+   "title_ar": "نص المصحف بالرسم العثماني – Quran Academy",
+   "title_en": "Quran Academy Uthmani text (mirrored by fawazahmed0/quran-api)",
+   "publisher": "quranacademy/quran-text",
+   "mirror": "https://github.com/fawazahmed0/quran-api",
+   "pin": {
+    "type": "git-commit",
+    "value": "93e6f64925ae76273520d636fcaaf061129f2316"
+   },
+   "license": "Mirror: Unlicense. Upstream: see github.com/quranacademy/quran-text.",
+   "files": [
+    {
+     "path": "editions/ara-quranacademy.json"
+    }
+   ],
+   "url_template": "https://raw.githubusercontent.com/fawazahmed0/quran-api/{pin}/{path}",
+   "locked_files": 1,
+   "locked_bytes": 1946083
+  },
+  {
+   "id": "tanzil-muyassar",
+   "role": "primary",
+   "kind": "tafsir",
+   "title_ar": "التفسير الميسر – مجمع الملك فهد لطباعة المصحف الشريف (نسخة تنزيل)",
+   "title_en": "Al-Tafsir al-Muyassar, KFGQPC (Tanzil copy, mirrored by fawazahmed0/quran-api)",
+   "publisher": "King Fahd Glorious Quran Printing Complex, via Tanzil",
+   "mirror": "https://github.com/fawazahmed0/quran-api",
+   "pin": {
+    "type": "git-commit",
+    "value": "93e6f64925ae76273520d636fcaaf061129f2316"
+   },
+   "license": "Tanzil: verbatim copying with attribution. Mirror: Unlicense.",
+   "files": [
+    {
+     "path": "editions/ara-kingfahadquranc.json"
+    }
+   ],
+   "url_template": "https://raw.githubusercontent.com/fawazahmed0/quran-api/{pin}/{path}",
+   "locked_files": 1,
+   "locked_bytes": 3086099
+  },
+  {
+   "id": "quran-meta",
+   "role": "primary",
+   "kind": "quran-metadata",
+   "title_ar": "بيانات السور (ترتيب النزول، المكي والمدني) – مأخوذة من بيانات مشروع تنزيل",
+   "title_en": "quran-meta 7.1.0 (Hafs lists generated from Tanzil metadata, cross-checked by its authors)",
+   "publisher": "quran-center/quran-meta (npm)",
+   "mirror": "https://www.npmjs.com/package/quran-meta",
+   "pin": {
+    "type": "npm",
+    "value": "quran-meta@7.1.0",
+    "integrity": "sha512-FW/lZsGvB3wgj/k1IMj+ALkTcvYQpHu0lNqZxhj9ICdmPQijGXWKAe33+tk16o83DD2DTfylluXY6jlBNZz4ng=="
+   },
+   "license": "MIT",
+   "files": [
+    {
+     "path": "quran-meta-7.1.0.tgz",
+     "url": "https://registry.npmjs.org/quran-meta/-/quran-meta-7.1.0.tgz"
+    }
+   ],
+   "locked_files": 1,
+   "locked_bytes": 185695
+  },
+  {
+   "id": "qurancom-chapters",
+   "role": "cross-check",
+   "kind": "quran-metadata",
+   "title_ar": "بيانات السور من Quran.com (ترتيب النزول ومكان النزول)",
+   "title_en": "Quran.com chapter metadata, packaged in quran-qcf4 1.1.0",
+   "publisher": "Quran.com open data, packaged by MohamadHajjRabee/quran-qcf4 (npm)",
+   "mirror": "https://www.npmjs.com/package/quran-qcf4",
+   "pin": {
+    "type": "npm",
+    "value": "quran-qcf4@1.1.0",
+    "integrity": "sha512-TJOKlv7l6U+eFsgaJJVP1cMkW5FOxSayJR9UJGb0KPv/+HjEGEJBMqcvNaSda/AmKpRt44xoxw1arWJPPbuG+Q=="
+   },
+   "license": "MIT (JSON data)",
+   "files": [
+    {
+     "path": "quran-qcf4-1.1.0.tgz",
+     "url": "https://registry.npmjs.org/quran-qcf4/-/quran-qcf4-1.1.0.tgz"
+    }
+   ],
+   "locked_files": 1,
+   "locked_bytes": 38882134
+  },
+  {
+   "id": "lk-hadith",
+   "role": "primary",
+   "kind": "hadith",
+   "title_ar": "مدونة الحديث (جامعة ليدز وجامعة الملك سعود) – صحيح البخاري وصحيح مسلم مع فصل السند عن المتن",
+   "title_en": "LK Hadith Corpus (Leeds University & King Saud University): Sahih al-Bukhari and Sahih Muslim, isnad and matn in separate columns",
+   "publisher": "Altammami, Atwell & Alsalka (IMAN 2019; LREC 2020)",
+   "mirror": "https://github.com/ShathaTm/LK-Hadith-Corpus",
+   "pin": {
+    "type": "git-commit",
+    "value": "c45fa64aa40bf1d4a34b9b35359640a583b02881"
+   },
+   "license": "No license file. The authors ask that the paper be cited. Confirm with the authors before public or commercial redistribution.",
+   "notes_ar": "بحسب وصف المدونة: صحيح البخاري رُوجع يدويًا ويُعد المعيار الذهبي، أما صحيح مسلم فقد فُصل فيه السند عن المتن آليًا بأداة دقتها 92٪.",
+   "files_generated": {
+    "Bukhari": [
+     1,
+     97
+    ],
+    "Muslim": [
+     0,
+     56
+    ]
+   },
+   "files": [
+    {
+     "path": "README.md"
+    }
+   ],
+   "url_template": "https://raw.githubusercontent.com/ShathaTm/LK-Hadith-Corpus/{pin}/{path}",
+   "locked_files": 155,
+   "locked_bytes": 49111003
+  },
+  {
+   "id": "fawaz-hadith",
+   "role": "cross-check",
+   "kind": "hadith",
+   "title_ar": "نسخة رقمية ثانية لصحيحي البخاري ومسلم (للمقابلة فقط)",
+   "title_en": "fawazahmed0/hadith-api Arabic Bukhari and Muslim (second digitization, used only for comparison)",
+   "publisher": "fawazahmed0/hadith-api (upstream source not stated)",
+   "mirror": "https://github.com/fawazahmed0/hadith-api",
+   "pin": {
+    "type": "git-commit",
+    "value": "df57907be35291c91ad6a6691180e22ca9920784"
+   },
+   "license": "Unlicense",
+   "files": [
+    {
+     "path": "editions/ara-bukhari.json"
+    },
+    {
+     "path": "editions/ara-muslim.json"
+    }
+   ],
+   "url_template": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/{pin}/{path}",
+   "locked_files": 2,
+   "locked_bytes": 18455223
+  },
+  {
+   "id": "qul-tafsir",
+   "role": "primary",
+   "kind": "tafsir",
+   "title_ar": "كتب التفسير (نسخ المكتبة القرآنية الشاملة QUL / Quran.com)",
+   "title_en": "Tafsir editions from spa5k/tafsir_api v1.2.3 (QUL / Quran.com data)",
+   "publisher": "spa5k/tafsir_api (data from Tarteel QUL and Quran.com)",
+   "mirror": "https://github.com/spa5k/tafsir_api",
+   "pin": {
+    "type": "git-tag",
+    "value": "v1.2.3",
+    "commit": "b6d01854b1b2e019e66cdaef6132e25521ee86f2"
+   },
+   "license": "MIT (repository). The classical texts are in the public domain; the digitizations come from QUL / Quran.com.",
+   "editions_generated": [
+    "ar-tafsir-muyassar",
+    "ar-tafsir-ibn-kathir",
+    "ar-tafsir-al-tabari",
+    "ar-tafseer-al-saddi",
+    "ar-tafsir-as-saadi",
+    "ar-tafsir-al-baghawi",
+    "ar-tafseer-al-qurtubi",
+    "adwa-al-bayan"
+   ],
+   "files": [
+    {
+     "path": "README.md"
+    },
+    {
+     "path": "tafsir/editions.json"
+    }
+   ],
+   "url_template": "https://raw.githubusercontent.com/spa5k/tafsir_api/{pin}/{path}",
+   "locked_files": 914,
+   "locked_bytes": 333726914
+  },
+  {
+   "id": "openiti-taqrib",
+   "role": "primary",
+   "kind": "rijal",
+   "title_ar": "تقريب التهذيب – ابن حجر العسقلاني (ت 852هـ)، تحقيق محمد عوامة، دار الرشيد، سوريا، الطبعة الأولى 1406هـ/1986م",
+   "title_en": "Ibn Hajar al-Asqalani, Taqrib al-Tahdhib, ed. Muhammad Awwama (Dar al-Rashid, 1986), OpenITI version JK000121",
+   "publisher": "OpenITI (Open Islamicate Texts Initiative)",
+   "mirror": "https://github.com/OpenITI/0875AH",
+   "pin": {
+    "type": "git-commit",
+    "value": "84bcccb29e25e83b29d8a662c20a088d0d278a43"
+   },
+   "license": "No license file in the repository. See the OpenITI documentation for corpus terms before redistribution.",
+   "files": [
+    {
+     "path": "data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.TaqribTahdhib/0852IbnHajarCasqalani.TaqribTahdhib.JK000121-ara1.completed"
+    },
+    {
+     "path": "data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.TaqribTahdhib/0852IbnHajarCasqalani.TaqribTahdhib.JK000121-ara1.yml"
+    }
+   ],
+   "url_template": "https://raw.githubusercontent.com/OpenITI/0875AH/{pin}/{path}",
+   "locked_files": 2,
+   "locked_bytes": 1899968
+  },
+  {
+   "id": "openiti-bidaya",
+   "role": "primary",
+   "kind": "fiqh",
+   "title_ar": "بداية المجتهد ونهاية المقتصد – ابن رشد الحفيد (ت 595هـ)، دار الفكر، بيروت (نسخة OpenITI JK000222)",
+   "title_en": "Ibn Rushd (al-Hafid), Bidayat al-Mujtahid wa-Nihayat al-Muqtasid, Dar al-Fikr (Beirut), OpenITI version JK000222",
+   "publisher": "OpenITI (Open Islamicate Texts Initiative)",
+   "mirror": "https://github.com/OpenITI/0600AH",
+   "pin": {
+    "type": "git-commit",
+    "value": "b9d1ba7f5ebe8250b4a3df6f4e54d51eb2806b1f"
+   },
+   "license": "No license file in the repository. See the OpenITI documentation for corpus terms before redistribution.",
+   "files": [
+    {
+     "path": "data/0595IbnRushdHafid/0595IbnRushdHafid.BidayatMujtahid/0595IbnRushdHafid.BidayatMujtahid.JK000222-ara1"
+    },
+    {
+     "path": "data/0595IbnRushdHafid/0595IbnRushdHafid.BidayatMujtahid/0595IbnRushdHafid.BidayatMujtahid.JK000222-ara1.yml"
+    }
+   ],
+   "url_template": "https://raw.githubusercontent.com/OpenITI/0600AH/{pin}/{path}",
+   "locked_files": 2,
+   "locked_bytes": 2900154
+  }
+ ],
+ "audit_status": {
+  "pass": 8,
+  "warn": 15,
+  "fail": 0,
+  "info": 11
+ }
+}

@@ -1,0 +1,998 @@
+[
+ {
+  "id": "m0.1",
+  "n": "1",
+  "similarity": 0.631,
+  "other_number": 7255
+ },
+ {
+  "id": "m0.4",
+  "n": "4",
+  "similarity": 0.512,
+  "other_number": 5143
+ },
+ {
+  "id": "m0.6",
+  "n": "6",
+  "similarity": 0.532,
+  "other_number": 736
+ },
+ {
+  "id": "m0.7",
+  "n": "7",
+  "similarity": 0.628,
+  "other_number": 3803
+ },
+ {
+  "id": "m0.8",
+  "n": "8",
+  "similarity": 0.316,
+  "other_number": 3706
+ },
+ {
+  "id": "m0.9",
+  "n": "9",
+  "similarity": 0.333,
+  "other_number": 161
+ },
+ {
+  "id": "m0.10",
+  "n": "10",
+  "similarity": 0.466,
+  "other_number": 6173
+ },
+ {
+  "id": "m0.11",
+  "n": "11",
+  "similarity": 0.26,
+  "other_number": 2488
+ },
+ {
+  "id": "m0.12",
+  "n": "12",
+  "similarity": 0.167,
+  "other_number": 3706
+ },
+ {
+  "id": "m0.13",
+  "n": "13",
+  "similarity": 0.571,
+  "other_number": 3073
+ },
+ {
+  "id": "m0.14",
+  "n": "14",
+  "similarity": 0.648,
+  "other_number": 15
+ },
+ {
+  "id": "m0.15",
+  "n": "15",
+  "similarity": 0.685,
+  "other_number": 15
+ },
+ {
+  "id": "m0.16",
+  "n": "16",
+  "similarity": 0.323,
+  "other_number": 5591
+ },
+ {
+  "id": "m0.17",
+  "n": "17",
+  "similarity": 0.276,
+  "other_number": 2740
+ },
+ {
+  "id": "m0.18",
+  "n": "18",
+  "similarity": 0.263,
+  "other_number": 3221
+ },
+ {
+  "id": "m0.19",
+  "n": "19",
+  "similarity": 0.483,
+  "other_number": 3825
+ },
+ {
+  "id": "m0.20",
+  "n": "20",
+  "similarity": 0.037,
+  "other_number": 4678
+ },
+ {
+  "id": "m0.21",
+  "n": "21",
+  "similarity": 0.292,
+  "other_number": 4471
+ },
+ {
+  "id": "m0.22",
+  "n": "22",
+  "similarity": 0.486,
+  "other_number": 3021
+ },
+ {
+  "id": "m0.23",
+  "n": "23",
+  "similarity": 0.351,
+  "other_number": 3716
+ },
+ {
+  "id": "m0.24",
+  "n": "24",
+  "similarity": 0.235,
+  "other_number": 5872
+ },
+ {
+  "id": "m0.25",
+  "n": "25",
+  "similarity": 0.343,
+  "other_number": 6866
+ },
+ {
+  "id": "m0.26",
+  "n": "26",
+  "similarity": 0.323,
+  "other_number": 6074
+ },
+ {
+  "id": "m0.27",
+  "n": "27",
+  "similarity": 0.426,
+  "other_number": 4154
+ },
+ {
+  "id": "m0.28",
+  "n": "28",
+  "similarity": 0.459,
+  "other_number": 4489
+ },
+ {
+  "id": "m0.29",
+  "n": "29",
+  "similarity": 0.353,
+  "other_number": 6678
+ },
+ {
+  "id": "m0.30",
+  "n": "30",
+  "similarity": 0.387,
+  "other_number": 7100
+ },
+ {
+  "id": "m0.31",
+  "n": "31",
+  "similarity": 0.175,
+  "other_number": 633
+ },
+ {
+  "id": "m0.32",
+  "n": "32",
+  "similarity": 0.361,
+  "other_number": 6232
+ },
+ {
+  "id": "m0.33",
+  "n": "33",
+  "similarity": 0.218,
+  "other_number": 7439
+ },
+ {
+  "id": "m0.34",
+  "n": "34",
+  "similarity": 0.116,
+  "other_number": 4382
+ },
+ {
+  "id": "m0.35",
+  "n": "35",
+  "similarity": 0.25,
+  "other_number": 3599
+ },
+ {
+  "id": "m0.36",
+  "n": "36",
+  "similarity": 0.275,
+  "other_number": 5030
+ },
+ {
+  "id": "m0.37",
+  "n": "37",
+  "similarity": 0.429,
+  "other_number": 4995
+ },
+ {
+  "id": "m0.38",
+  "n": "38",
+  "similarity": 0.248,
+  "other_number": 6291
+ },
+ {
+  "id": "m0.39",
+  "n": "39",
+  "similarity": 0.19,
+  "other_number": 3137
+ },
+ {
+  "id": "m0.40",
+  "n": "40",
+  "similarity": 0.272,
+  "other_number": 4011
+ },
+ {
+  "id": "m0.41",
+  "n": "41",
+  "similarity": 0.179,
+  "other_number": 6707
+ },
+ {
+  "id": "m0.42",
+  "n": "42",
+  "similarity": 0.256,
+  "other_number": 6291
+ },
+ {
+  "id": "m0.43",
+  "n": "43",
+  "similarity": 0.205,
+  "other_number": 3397
+ },
+ {
+  "id": "m0.44",
+  "n": "44",
+  "similarity": 0.286,
+  "other_number": 1917
+ },
+ {
+  "id": "m0.45",
+  "n": "45",
+  "similarity": 0.235,
+  "other_number": 2117
+ },
+ {
+  "id": "m0.46",
+  "n": "46",
+  "similarity": 0.319,
+  "other_number": 1917
+ },
+ {
+  "id": "m0.47",
+  "n": "47",
+  "similarity": 0.25,
+  "other_number": 4995
+ },
+ {
+  "id": "m0.48",
+  "n": "48",
+  "similarity": 0.292,
+  "other_number": 4154
+ },
+ {
+  "id": "m0.49",
+  "n": "49",
+  "similarity": 0.263,
+  "other_number": 1917
+ },
+ {
+  "id": "m0.50",
+  "n": "50",
+  "similarity": 0.424,
+  "other_number": 3551
+ },
+ {
+  "id": "m0.51",
+  "n": "51",
+  "similarity": 0.232,
+  "other_number": 1207
+ },
+ {
+  "id": "m0.52",
+  "n": "52",
+  "similarity": 0.234,
+  "other_number": 2909
+ },
+ {
+  "id": "m0.53",
+  "n": "53",
+  "similarity": 0.25,
+  "other_number": 3716
+ },
+ {
+  "id": "m0.54",
+  "n": "54",
+  "similarity": 0.215,
+  "other_number": 110
+ },
+ {
+  "id": "m0.55",
+  "n": "55",
+  "similarity": 0.356,
+  "other_number": 1647
+ },
+ {
+  "id": "m0.56",
+  "n": "56",
+  "similarity": 0.24,
+  "other_number": 4995
+ },
+ {
+  "id": "m0.57",
+  "n": "57",
+  "similarity": 0.348,
+  "other_number": 1300
+ },
+ {
+  "id": "m0.58",
+  "n": "58",
+  "similarity": 0.182,
+  "other_number": 110
+ },
+ {
+  "id": "m0.59",
+  "n": "59",
+  "similarity": 0.202,
+  "other_number": 2909
+ },
+ {
+  "id": "m0.60",
+  "n": "60",
+  "similarity": 0.254,
+  "other_number": 1574
+ },
+ {
+  "id": "m0.61",
+  "n": "61",
+  "similarity": 0.364,
+  "other_number": 3551
+ },
+ {
+  "id": "m0.62",
+  "n": "62",
+  "similarity": 0.292,
+  "other_number": 5562
+ },
+ {
+  "id": "m0.63",
+  "n": "63",
+  "similarity": 0.244,
+  "other_number": 7412
+ },
+ {
+  "id": "m0.64",
+  "n": "64",
+  "similarity": 0.184,
+  "other_number": 6216
+ },
+ {
+  "id": "m0.65",
+  "n": "65",
+  "similarity": 0.435,
+  "other_number": 256
+ },
+ {
+  "id": "m0.66",
+  "n": "66",
+  "similarity": 0.423,
+  "other_number": 6783
+ },
+ {
+  "id": "m0.67",
+  "n": "67",
+  "similarity": 0.4,
+  "other_number": 283
+ },
+ {
+  "id": "m0.68",
+  "n": "68",
+  "similarity": 0.215,
+  "other_number": 4787
+ },
+ {
+  "id": "m0.69",
+  "n": "69",
+  "similarity": 0.324,
+  "other_number": 3551
+ },
+ {
+  "id": "m0.70",
+  "n": "70",
+  "similarity": 0.178,
+  "other_number": 4736
+ },
+ {
+  "id": "m0.71",
+  "n": "71",
+  "similarity": 0.184,
+  "other_number": 110
+ },
+ {
+  "id": "m0.72",
+  "n": "72",
+  "similarity": 0.22,
+  "other_number": 4629
+ },
+ {
+  "id": "m0.73",
+  "n": "73",
+  "similarity": 0.212,
+  "other_number": 6320
+ },
+ {
+  "id": "m0.74",
+  "n": "74",
+  "similarity": 0.194,
+  "other_number": 1030
+ },
+ {
+  "id": "m0.75",
+  "n": "75",
+  "similarity": 0.165,
+  "other_number": 381
+ },
+ {
+  "id": "m0.76",
+  "n": "76",
+  "similarity": 0.168,
+  "other_number": 344
+ },
+ {
+  "id": "m0.77",
+  "n": "77",
+  "similarity": 0.162,
+  "other_number": 3913
+ },
+ {
+  "id": "m0.78",
+  "n": "78",
+  "similarity": 0.179,
+  "other_number": 381
+ },
+ {
+  "id": "m0.79",
+  "n": "79",
+  "similarity": 0.241,
+  "other_number": 4827
+ },
+ {
+  "id": "m0.80",
+  "n": "80",
+  "similarity": 0.22,
+  "other_number": 6304
+ },
+ {
+  "id": "m0.81",
+  "n": "81",
+  "similarity": 0.164,
+  "other_number": 7060
+ },
+ {
+  "id": "m0.82",
+  "n": "82",
+  "similarity": 0.163,
+  "other_number": 2733
+ },
+ {
+  "id": "m0.83",
+  "n": "83",
+  "similarity": 0.314,
+  "other_number": 7376
+ },
+ {
+  "id": "m0.84",
+  "n": "84",
+  "similarity": 0.196,
+  "other_number": 259
+ },
+ {
+  "id": "m0.85",
+  "n": "85",
+  "similarity": 0.174,
+  "other_number": 5562
+ },
+ {
+  "id": "m0.86",
+  "n": "86",
+  "similarity": 0.18,
+  "other_number": 2355
+ },
+ {
+  "id": "m0.87",
+  "n": "87",
+  "similarity": 0.272,
+  "other_number": 6291
+ },
+ {
+  "id": "m0.88",
+  "n": "88",
+  "similarity": 0.267,
+  "other_number": 4360
+ },
+ {
+  "id": "m0.89",
+  "n": "89",
+  "similarity": 0.357,
+  "other_number": 3961
+ },
+ {
+  "id": "m0.90",
+  "n": "90",
+  "similarity": 0.258,
+  "other_number": 6621
+ },
+ {
+  "id": "m0.91",
+  "n": "91",
+  "similarity": 0.214,
+  "other_number": 2602
+ },
+ {
+  "id": "m0.92",
+  "n": "92",
+  "similarity": 0.122,
+  "other_number": 3723
+ },
+ {
+  "id": "m1.132",
+  "n": "224",
+  "similarity": 0.742,
+  "other_number": 226
+ },
+ {
+  "id": "m1.150",
+  "n": "242",
+  "similarity": 0.659,
+  "other_number": 1850
+ },
+ {
+  "id": "m1.211",
+  "n": "303",
+  "similarity": 0.432,
+  "other_number": 302
+ },
+ {
+  "id": "m1.290",
+  "n": "382",
+  "similarity": 0.797,
+  "other_number": 383
+ },
+ {
+  "id": "m1.291",
+  "n": "383",
+  "similarity": 0.505,
+  "other_number": 383
+ },
+ {
+  "id": "m1.295",
+  "n": "387",
+  "similarity": 0.357,
+  "other_number": 387
+ },
+ {
+  "id": "m1.374",
+  "n": "466",
+  "similarity": 0.237,
+  "other_number": 5967
+ },
+ {
+  "id": "m2.104",
+  "n": "637",
+  "similarity": 0.397,
+  "other_number": 1505
+ },
+ {
+  "id": "m3.41",
+  "n": "718",
+  "similarity": 0.302,
+  "other_number": 719
+ },
+ {
+  "id": "m4.16",
+  "n": "850",
+  "similarity": 0.39,
+  "other_number": 6439
+ },
+ {
+  "id": "m5.80",
+  "n": "1236",
+  "similarity": 0.527,
+  "other_number": 2941
+ },
+ {
+  "id": "m5.219",
+  "n": "1375",
+  "similarity": 0.697,
+  "other_number": 1397
+ },
+ {
+  "id": "m5.220",
+  "n": "1376",
+  "similarity": 0.476,
+  "other_number": 523
+ },
+ {
+  "id": "m5.221",
+  "n": "1377",
+  "similarity": 0.593,
+  "other_number": 4467
+ },
+ {
+  "id": "m5.252",
+  "n": "1408",
+  "similarity": 0.291,
+  "other_number": 3424
+ },
+ {
+  "id": "m5.253",
+  "n": "1409",
+  "similarity": 0.25,
+  "other_number": 5077
+ },
+ {
+  "id": "m6.331",
+  "n": "1880",
+  "similarity": 0.703,
+  "other_number": 5273
+ },
+ {
+  "id": "m11.111",
+  "n": "2186",
+  "similarity": 0.522,
+  "other_number": 2232
+ },
+ {
+  "id": "m12.67",
+  "n": "2280",
+  "similarity": 0.629,
+  "other_number": 7257
+ },
+ {
+  "id": "m12.107",
+  "n": "2320",
+  "similarity": 0.595,
+  "other_number": 6910
+ },
+ {
+  "id": "m15.18",
+  "n": "2749",
+  "similarity": 0.59,
+  "other_number": 6435
+ },
+ {
+  "id": "m15.245",
+  "n": "2976",
+  "similarity": 0.312,
+  "other_number": 610
+ },
+ {
+  "id": "m15.467",
+  "n": "3198",
+  "similarity": 0.58,
+  "other_number": 2220
+ },
+ {
+  "id": "m16.111",
+  "n": "3443",
+  "similarity": 0.321,
+  "other_number": 3506
+ },
+ {
+  "id": "m16.126",
+  "n": "3458",
+  "similarity": 0.795,
+  "other_number": 3523
+ },
+ {
+  "id": "m16.127",
+  "n": "3459",
+  "similarity": 0.718,
+  "other_number": 4287
+ },
+ {
+  "id": "m18.78",
+  "n": "3664",
+  "similarity": 0.328,
+  "other_number": 1182
+ },
+ {
+  "id": "m21.39",
+  "n": "3769",
+  "similarity": 0.558,
+  "other_number": 7444
+ },
+ {
+  "id": "m21.45",
+  "n": "3775",
+  "similarity": 0.548,
+  "other_number": 5686
+ },
+ {
+  "id": "m27.29",
+  "n": "4204",
+  "similarity": 0.315,
+  "other_number": 4281
+ },
+ {
+  "id": "m29.38",
+  "n": "4358",
+  "similarity": 0.289,
+  "other_number": 124
+ },
+ {
+  "id": "m32.88",
+  "n": "4528",
+  "similarity": 0.394,
+  "other_number": 3493
+ },
+ {
+  "id": "m32.161",
+  "n": "4601",
+  "similarity": 0.375,
+  "other_number": 3950
+ },
+ {
+  "id": "m35.56",
+  "n": "5036",
+  "similarity": 0.479,
+  "other_number": 5807
+ },
+ {
+  "id": "m35.57",
+  "n": "5037",
+  "similarity": 0.397,
+  "other_number": 5122
+ },
+ {
+  "id": "m36.88",
+  "n": "5130",
+  "similarity": 0.424,
+  "other_number": 4526
+ },
+ {
+  "id": "m36.258",
+  "n": "5300",
+  "similarity": 0.741,
+  "other_number": 7120
+ },
+ {
+  "id": "m37.153",
+  "n": "5453",
+  "similarity": 0.433,
+  "other_number": 6787
+ },
+ {
+  "id": "m37.154",
+  "n": "5454",
+  "similarity": 0.733,
+  "other_number": 2413
+ },
+ {
+  "id": "m37.155",
+  "n": "5455",
+  "similarity": 0.298,
+  "other_number": 5598
+ },
+ {
+  "id": "m37.156",
+  "n": "5456",
+  "similarity": 0.778,
+  "other_number": 6512
+ },
+ {
+  "id": "m38.49",
+  "n": "5542",
+  "similarity": 0.278,
+  "other_number": 6098
+ },
+ {
+  "id": "m43.55",
+  "n": "5873",
+  "similarity": 0.587,
+  "other_number": 1372
+ },
+ {
+  "id": "m43.56",
+  "n": "5874",
+  "similarity": 0.323,
+  "other_number": 5506
+ },
+ {
+  "id": "m43.57",
+  "n": "5875",
+  "similarity": 0.341,
+  "other_number": 961
+ },
+ {
+  "id": "m43.58",
+  "n": "5876",
+  "similarity": 0.442,
+  "other_number": 7090
+ },
+ {
+  "id": "m43.59",
+  "n": "5877",
+  "similarity": 0.385,
+  "other_number": 7091
+ },
+ {
+  "id": "m43.60",
+  "n": "5878",
+  "similarity": 0.419,
+  "other_number": 6347
+ },
+ {
+  "id": "m43.61",
+  "n": "5879",
+  "similarity": 0.317,
+  "other_number": 5356
+ },
+ {
+  "id": "m43.62",
+  "n": "5880",
+  "similarity": 0.6,
+  "other_number": 4711
+ },
+ {
+  "id": "m44.231",
+  "n": "6275",
+  "similarity": 0.608,
+  "other_number": 1169
+ },
+ {
+  "id": "m45.29",
+  "n": "6401",
+  "similarity": 0.48,
+  "other_number": 7093
+ },
+ {
+  "id": "m45.30",
+  "n": "6402",
+  "similarity": 0.301,
+  "other_number": 6340
+ },
+ {
+  "id": "m45.198",
+  "n": "6570",
+  "similarity": 0.207,
+  "other_number": 6946
+ },
+ {
+  "id": "m47.20",
+  "n": "6661",
+  "similarity": 0.568,
+  "other_number": 7092
+ },
+ {
+  "id": "m48.40",
+  "n": "6711",
+  "similarity": 0.256,
+  "other_number": 6842
+ },
+ {
+  "id": "m50.63",
+  "n": "6876",
+  "similarity": 0.478,
+  "other_number": 7019
+ },
+ {
+  "id": "m50.66",
+  "n": "6879",
+  "similarity": 0.269,
+  "other_number": 7426
+ },
+ {
+  "id": "m53.6",
+  "n": "6981",
+  "similarity": 0.238,
+  "other_number": 3314
+ },
+ {
+  "id": "m54.22",
+  "n": "7094",
+  "similarity": 0.742,
+  "other_number": 4702
+ },
+ {
+  "id": "m54.67",
+  "n": "7139",
+  "similarity": 0.608,
+  "other_number": 958
+ },
+ {
+  "id": "m54.85",
+  "n": "7157",
+  "similarity": 0.667,
+  "other_number": 1495
+ },
+ {
+  "id": "m54.92",
+  "n": "7164",
+  "similarity": 0.571,
+  "other_number": 6431
+ },
+ {
+  "id": "m54.93",
+  "n": "7165",
+  "similarity": 0.781,
+  "other_number": 7327
+ },
+ {
+  "id": "m54.94",
+  "n": "7166",
+  "similarity": 0.541,
+  "other_number": 5899
+ },
+ {
+  "id": "m54.96",
+  "n": "7168",
+  "similarity": 0.413,
+  "other_number": 4706
+ },
+ {
+  "id": "m54.97",
+  "n": "7169",
+  "similarity": 0.527,
+  "other_number": 1454
+ },
+ {
+  "id": "m54.98",
+  "n": "7170",
+  "similarity": 0.566,
+  "other_number": 4279
+ },
+ {
+  "id": "m54.99",
+  "n": "7171",
+  "similarity": 0.304,
+  "other_number": 7205
+ },
+ {
+  "id": "m54.100",
+  "n": "7172",
+  "similarity": 0.462,
+  "other_number": 2688
+ },
+ {
+  "id": "m54.101",
+  "n": "7173",
+  "similarity": 0.447,
+  "other_number": 5474
+ },
+ {
+  "id": "m54.103",
+  "n": "7175",
+  "similarity": 0.426,
+  "other_number": 2426
+ },
+ {
+  "id": "m54.104",
+  "n": "7176",
+  "similarity": 0.622,
+  "other_number": 2504
+ },
+ {
+  "id": "m54.105",
+  "n": "7177",
+  "similarity": 0.614,
+  "other_number": 7257
+ },
+ {
+  "id": "m54.106",
+  "n": "7178",
+  "similarity": 0.552,
+  "other_number": 1453
+ },
+ {
+  "id": "m54.107",
+  "n": "7179",
+  "similarity": 0.612,
+  "other_number": 4213
+ },
+ {
+  "id": "m54.108",
+  "n": "7180",
+  "similarity": 0.532,
+  "other_number": 6970
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "muyassar",
+  "title": "التفسير الميسر",
+  "author": "نخبة من العلماء – مجمع الملك فهد لطباعة المصحف الشريف",
+  "source": "tanzil-muyassar",
+  "hosting": "local",
+  "brief": true,
+  "ayahs_with_text": 6236
+ },
+ {
+  "id": "saadi",
+  "title": "تيسير الكريم الرحمن في تفسير كلام المنان (تفسير السعدي)",
+  "author": "عبد الرحمن بن ناصر السعدي",
+  "source": "qul-tafsir",
+  "qul": "ar-tafseer-al-saddi",
+  "hosting": "local",
+  "brief": true,
+  "ayahs_with_text": 6177
+ },
+ {
+  "id": "ibn-kathir",
+  "title": "تفسير القرآن العظيم (تفسير ابن كثير)",
+  "author": "إسماعيل بن عمر بن كثير",
+  "source": "qul-tafsir",
+  "qul": "ar-tafsir-ibn-kathir",
+  "hosting": "remote",
+  "ayahs_with_text": 6236,
+  "url": "https://raw.githubusercontent.com/spa5k/tafsir_api/b6d01854b1b2e019e66cdaef6132e25521ee86f2/tafsir/ar-tafsir-ibn-kathir/{s}/{a}.json"
+ },
+ {
+  "id": "tabari",
+  "title": "جامع البيان عن تأويل آي القرآن (تفسير الطبري)",
+  "author": "محمد بن جرير الطبري",
+  "source": "qul-tafsir",
+  "qul": "ar-tafsir-al-tabari",
+  "hosting": "remote",
+  "ayahs_with_text": 6236,
+  "url": "https://raw.githubusercontent.com/spa5k/tafsir_api/b6d01854b1b2e019e66cdaef6132e25521ee86f2/tafsir/ar-tafsir-al-tabari/{s}/{a}.json"
+ },
+ {
+  "id": "baghawi",
+  "title": "معالم التنزيل (تفسير البغوي)",
+  "author": "الحسين بن مسعود البغوي",
+  "source": "qul-tafsir",
+  "qul": "ar-tafsir-al-baghawi",
+  "hosting": "remote",
+  "ayahs_with_text": 6236,
+  "url": "https://raw.githubusercontent.com/spa5k/tafsir_api/b6d01854b1b2e019e66cdaef6132e25521ee86f2/tafsir/ar-tafsir-al-baghawi/{s}/{a}.json"
+ },
+ {
+  "id": "qurtubi",
+  "title": "الجامع لأحكام القرآن (تفسير القرطبي)",
+  "author": "محمد بن أحمد القرطبي",
+  "source": "qul-tafsir",
+  "qul": "ar-tafseer-al-qurtubi",
+  "hosting": "remote",
+  "fiqh": true,
+  "ayahs_with_text": 6236,
+  "url": "https://raw.githubusercontent.com/spa5k/tafsir_api/b6d01854b1b2e019e66cdaef6132e25521ee86f2/tafsir/ar-tafseer-al-qurtubi/{s}/{a}.json"
+ },
+ {
+  "id": "adwa",
+  "title": "أضواء البيان في إيضاح القرآن بالقرآن",
+  "author": "محمد الأمين الشنقيطي",
+  "source": "qul-tafsir",
+  "qul": "adwa-al-bayan",
+  "hosting": "remote",
+  "ayahs_with_text": 2320,
+  "url": "https://raw.githubusercontent.com/spa5k/tafsir_api/b6d01854b1b2e019e66cdaef6132e25521ee86f2/tafsir/adwa-al-bayan/{s}/{a}.json"
+ }
+]

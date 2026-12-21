@@ -1,0 +1,358 @@
+[
+ {
+  "id": "quran.ayah-counts",
+  "status": "pass",
+  "title_ar": "عدد الآيات في كل سورة",
+  "summary_ar": "عدد الآيات 6236، ومتطابق في المصادر الثلاثة (مجمع الملك فهد، تنزيل، Quran.com) لكل السور الـ114",
+  "details": null,
+  "numbers": {
+   "total": 6236,
+   "surahs_with_differences": 0
+  }
+ },
+ {
+  "id": "quran.revelation-order",
+  "status": "pass",
+  "title_ar": "ترتيب النزول",
+  "summary_ar": "ترتيب النزول متطابق بين بيانات تنزيل وبيانات Quran.com لكل السور الـ114، وهو تبديل كامل من 1 إلى 114",
+  "details": "audit/revelation-order.json",
+  "numbers": {
+   "differences": 0
+  }
+ },
+ {
+  "id": "quran.revelation-place",
+  "status": "pass",
+  "title_ar": "المكي والمدني",
+  "summary_ar": "التصنيف المكي/المدني متطابق بين المصدرين",
+  "details": "audit/revelation-order.json",
+  "numbers": {
+   "differences": 0
+  }
+ },
+ {
+  "id": "quran.revelation-order-note",
+  "status": "info",
+  "title_ar": "ملاحظة منهجية عن ترتيب النزول",
+  "summary_ar": "ترتيب النزول المعتمد هنا هو الترتيب الوارد في بيانات تنزيل وQuran.com. ترتيب النزول اجتهادي عند أهل العلم، وتوجد ترتيبات أخرى؛ لذلك يُعرض مصدره مع كل سورة.",
+  "details": null,
+  "numbers": {}
+ },
+ {
+  "id": "quran.uthmani-crosscheck",
+  "status": "warn",
+  "title_ar": "مقابلة الرسم العثماني حرفًا بحرف",
+  "summary_ar": "قوبلت حروف كل آية ونقاطها (دون الحركات والعلامات وصور الهمزة) بين نسخة مجمع الملك فهد ونسخة Quran Academy: 6161 آية متطابقة تمامًا، و74 آية حروفها متطابقة والفرق في الفصل بين الكلمات فقط (مثل: أولا / أو لا)، و1 آية فيها فرق في الحروف. كل الفروق مكتوبة في التقرير للمراجعة.",
+  "details": "audit/quran-uthmani-crosscheck.json",
+  "numbers": {
+   "identical": 6161,
+   "spacing_only": 74,
+   "letter_differences": 1
+  }
+ },
+ {
+  "id": "quran.imlaei-crosscheck",
+  "status": "warn",
+  "title_ar": "مقابلة النص الإملائي (المستخدم في البحث)",
+  "summary_ar": "قوبل النص الإملائي لمجمع الملك فهد بنص تنزيل المبسط: 5546 آية متطابقة، و690 آية فيها فرق إملائي مكتوب في التقرير. (نسخة تنزيل المنقولة تضع البسملة في أول الآية الأولى من 112 سورة؛ أُزيلت للمقابلة فقط)",
+  "details": "audit/quran-imlaei-crosscheck.json",
+  "numbers": {
+   "identical": 5546,
+   "different": 690
+  }
+ },
+ {
+  "id": "quran.hijra-boundary",
+  "status": "info",
+  "title_ar": "حد الهجرة على الحبل",
+  "summary_ar": "في ترتيب النزول المعتمد تأتي كل السور المكية أولًا ثم كل السور المدنية؛ أول سورة مدنية هي البَقَرَة (رقم 87 في ترتيب النزول)",
+  "details": null,
+  "numbers": {
+   "first_madani_order": 87,
+   "clean": true
+  }
+ },
+ {
+  "id": "tafsir.muyassar.coverage",
+  "status": "info",
+  "title_ar": "تغطية التفسير الميسر",
+  "summary_ar": "6236 آية من 6236 لها نص في هذه النسخة",
+  "details": null,
+  "numbers": {
+   "ayahs_with_text": 6236
+  }
+ },
+ {
+  "id": "tafsir.saadi.coverage",
+  "status": "warn",
+  "title_ar": "تغطية تيسير الكريم الرحمن في تفسير كلام المنان (تفسير السعدي)",
+  "summary_ar": "6177 آية من 6236 لها نص في هذه النسخة؛ الآيات الأخرى تظهر بلا تفسير في هذه النسخة ولا يُكمَّل نقصها من غيرها",
+  "details": null,
+  "numbers": {
+   "ayahs_with_text": 6177
+  }
+ },
+ {
+  "id": "tafsir.ibn-kathir.coverage",
+  "status": "info",
+  "title_ar": "تغطية تفسير القرآن العظيم (تفسير ابن كثير)",
+  "summary_ar": "6236 آية من 6236 لها نص في هذه النسخة",
+  "details": null,
+  "numbers": {
+   "ayahs_with_text": 6236
+  }
+ },
+ {
+  "id": "tafsir.tabari.coverage",
+  "status": "info",
+  "title_ar": "تغطية جامع البيان عن تأويل آي القرآن (تفسير الطبري)",
+  "summary_ar": "6236 آية من 6236 لها نص في هذه النسخة",
+  "details": null,
+  "numbers": {
+   "ayahs_with_text": 6236
+  }
+ },
+ {
+  "id": "tafsir.baghawi.coverage",
+  "status": "info",
+  "title_ar": "تغطية معالم التنزيل (تفسير البغوي)",
+  "summary_ar": "6236 آية من 6236 لها نص في هذه النسخة",
+  "details": null,
+  "numbers": {
+   "ayahs_with_text": 6236
+  }
+ },
+ {
+  "id": "tafsir.qurtubi.coverage",
+  "status": "info",
+  "title_ar": "تغطية الجامع لأحكام القرآن (تفسير القرطبي)",
+  "summary_ar": "6236 آية من 6236 لها نص في هذه النسخة",
+  "details": null,
+  "numbers": {
+   "ayahs_with_text": 6236
+  }
+ },
+ {
+  "id": "tafsir.adwa.coverage",
+  "status": "warn",
+  "title_ar": "تغطية أضواء البيان في إيضاح القرآن بالقرآن",
+  "summary_ar": "2320 آية من 6236 لها نص في هذه النسخة؛ الآيات الأخرى تظهر بلا تفسير في هذه النسخة ولا يُكمَّل نقصها من غيرها",
+  "details": null,
+  "numbers": {
+   "ayahs_with_text": 2320
+  }
+ },
+ {
+  "id": "tafsir.muyassar.crosscheck",
+  "status": "warn",
+  "title_ar": "مقابلة التفسير الميسر بين نسختين",
+  "summary_ar": "قوبل نص التفسير الميسر (نسخة تنزيل عن مجمع الملك فهد، وهي المعروضة) بنسخة QUL آيةً آية: 4466 آية متطابقة، و729 آية فروقها يسيرة (تشابه 97٪ فأكثر)، و1041 آية تختلف أكثر من ذلك. كلها في التقرير.",
+  "details": "audit/muyassar-crosscheck.json",
+  "numbers": {
+   "identical": 4466,
+   "minor": 729,
+   "different": 1041
+  }
+ },
+ {
+  "id": "tafsir.saadi.crosscheck",
+  "status": "warn",
+  "title_ar": "مقابلة تفسير السعدي بين نسختين رقميتين",
+  "summary_ar": "قوبلت كلمات كل سورة بين نسختي QUL لتفسير السعدي. السور التي يقل تشابهها عن 90٪: [1, 2, 3, 12, 94, 109, 114]. النسختان مقسمتان على الآيات بطريقتين مختلفتين، لذا كانت المقابلة على مستوى السورة.",
+  "details": "audit/saadi-crosscheck.json",
+  "numbers": {
+   "surahs_below_90": 7
+  }
+ },
+ {
+  "id": "tafsir.single-source",
+  "status": "warn",
+  "title_ar": "تفاسير من مصدر رقمي واحد",
+  "summary_ar": "لم نجد بعدُ نسخة رقمية ثانية مستقلة للمقابلة لهذه التفاسير، فهي معروضة كما في مصدرها المثبت مع بصمة SHA-256 لكل مقطع: تفسير القرآن العظيم (تفسير ابن كثير)، جامع البيان عن تأويل آي القرآن (تفسير الطبري)، معالم التنزيل (تفسير البغوي)، الجامع لأحكام القرآن (تفسير القرطبي)، أضواء البيان في إيضاح القرآن بالقرآن",
+  "details": null,
+  "numbers": {}
+ },
+ {
+  "id": "hadith.bukhari.count",
+  "status": "info",
+  "title_ar": "صحيح البخاري: عدد الأحاديث في المدونة",
+  "summary_ar": "7345 حديثًا في 97 كتابًا. الأرقام المعروضة هي أرقام المدونة كما هي؛ 19 رقمًا مكررًا في المصدر نفسه",
+  "details": null,
+  "numbers": {
+   "hadiths": 7345,
+   "kutub": 97,
+   "duplicate_numbers": 19
+  }
+ },
+ {
+  "id": "hadith.bukhari.segmentation",
+  "status": "pass",
+  "title_ar": "صحيح البخاري: فصل السند عن المتن",
+  "summary_ar": "فصل السند عن المتن في هذا الكتاب مراجَع يدويًا بحسب وصف المدونة (المعيار الذهبي فيها).",
+  "details": null,
+  "numbers": {}
+ },
+ {
+  "id": "hadith.muslim.count",
+  "status": "info",
+  "title_ar": "صحيح مسلم: عدد الأحاديث في المدونة",
+  "summary_ar": "7314 حديثًا في 57 كتابًا. الأرقام المعروضة هي أرقام المدونة كما هي",
+  "details": null,
+  "numbers": {
+   "hadiths": 7314,
+   "kutub": 57,
+   "duplicate_numbers": 0
+  }
+ },
+ {
+  "id": "hadith.muslim.segmentation",
+  "status": "warn",
+  "title_ar": "صحيح مسلم: فصل السند عن المتن",
+  "summary_ar": "فصل السند عن المتن في هذا الكتاب آلي بأداة دقتها 92٪ بحسب وصف المدونة، ولم يُراجع يدويًا؛ قد يقع الحد بين السند والمتن في غير موضعه.",
+  "details": null,
+  "numbers": {}
+ },
+ {
+  "id": "hadith.narrator-spans",
+  "status": "warn",
+  "title_ar": "تمييز أسماء الرواة داخل السند",
+  "summary_ar": "حُدِّدت أسماء الرواة داخل الأسانيد بقاعدة آلية (القطع عند صيغ الأداء مثل: حدثنا، أخبرنا، عن). النتيجة 8060 صيغة اسم مختلفة. النص لا يتغير، والقاعدة قد تخطئ في حدود الاسم؛ ولا يُنسب أي اسم إلى ترجمة راوٍ إلا بتأكيد من المستخدم.",
+  "details": null,
+  "numbers": {
+   "distinct_name_forms": 8060
+  }
+ },
+ {
+  "id": "hadith.bukhari.crosscheck",
+  "status": "warn",
+  "title_ar": "مقابلة صحيح البخاري بنسخة رقمية ثانية",
+  "summary_ar": "قوبل كل حديث (سندًا ومتنًا، دون التشكيل) بأقرب نص له في نسخة fawazahmed0: 6782 متطابق تقريبًا (95٪ فأكثر)، 384 بفروق يسيرة (80–95٪)، 179 يحتاج مراجعة (أقل من 80٪)، 0 لم يوجد له مقابل. من 7345. نسبة التطابق تظهر بجانب كل حديث.",
+  "details": "audit/hadith-crosscheck-bukhari.json",
+  "numbers": {
+   "same": 6782,
+   "minor": 384,
+   "review": 179,
+   "none": 0
+  }
+ },
+ {
+  "id": "hadith.muslim.crosscheck",
+  "status": "warn",
+  "title_ar": "مقابلة صحيح مسلم بنسخة رقمية ثانية",
+  "summary_ar": "قوبل كل حديث (سندًا ومتنًا، دون التشكيل) بأقرب نص له في نسخة fawazahmed0: 7139 متطابق تقريبًا (95٪ فأكثر)، 9 بفروق يسيرة (80–95٪)، 166 يحتاج مراجعة (أقل من 80٪)، 0 لم يوجد له مقابل. من 7314. نسبة التطابق تظهر بجانب كل حديث.",
+  "details": "audit/hadith-crosscheck-muslim.json",
+  "numbers": {
+   "same": 7139,
+   "minor": 9,
+   "review": 166,
+   "none": 0
+  }
+ },
+ {
+  "id": "rijal.taqrib",
+  "status": "warn",
+  "title_ar": "تقريب التهذيب",
+  "summary_ar": "8522 ترجمة مرقمة (من 1 إلى 8524)؛ أرقام غير موجودة في النص الرقمي: 6؛ أرقام مكررة: 4. النص كما في OpenITI بعد حذف علامات الترميز فقط، ومع كل ترجمة رقم صفحتها في الطبعة.",
+  "details": null,
+  "numbers": {
+   "entries": 8522,
+   "missing_numbers": 6,
+   "duplicate_numbers": 4
+  }
+ },
+ {
+  "id": "rijal.identification",
+  "status": "info",
+  "title_ar": "ربط اسم الراوي في السند بترجمته",
+  "summary_ar": "لا تربط الأداة اسمًا في سند بترجمة في التقريب آليًا؛ تعرض الترجمات المحتملة فقط، والربط يثبت بتأكيد المستخدم ويُحفظ في ملف المراجعة.",
+  "details": null,
+  "numbers": {}
+ },
+ {
+  "id": "links.tafsir-citations",
+  "status": "pass",
+  "title_ar": "روابط الآيات من إحالات كتب التفسير",
+  "summary_ar": "وُجدت في نصوص التفاسير إحالات صريحة مثل [الطلاق: 2]. 16226 إحالة تحقق نصها: الكلمات المقتبسة قبلها موجودة في الآية المحال إليها. 8682 إحالة صريحة بلا اقتباس مطابق تُعرض بعلامة «غير متحقق». 218 إحالة رقمها خارج عدد آيات السورة أُهملت.",
+  "details": "audit/citations-stats.json",
+  "numbers": {
+   "verified": 16226,
+   "unverified": 8682,
+   "bad_number": 218
+  }
+ },
+ {
+  "id": "links.tafsir-citations-names",
+  "status": "warn",
+  "title_ar": "أسماء سور لم تُعرف في الإحالات",
+  "summary_ar": "74 صيغة لاسم سورة لم تطابق أسماء السور في المصادر، فلم تُربط إحالاتها (118 إحالة). يمكن إضافة اسم بديل موثَّق في curation/surah-aliases.json.",
+  "details": "audit/citations-unresolved-names.json",
+  "numbers": {
+   "names": 74,
+   "citations": 118
+  }
+ },
+ {
+  "id": "links.hadith-quotes",
+  "status": "pass",
+  "title_ar": "روابط الآيات بالأحاديث",
+  "summary_ar": "685 اقتباسًا بين قوسين { } في متون الأحاديث وُجد في موضع واحد فقط من القرآن، و138 آية كاملة (5 كلمات فأكثر، غير مكررة في القرآن) مكتوبة في المتن. المجموع: 632 حديثًا مرتبطًا بآيات. أُهمل 66 اقتباسًا يتكرر نصه في أكثر من موضع، و145 اقتباسًا من كلمة واحدة.",
+  "details": null,
+  "numbers": {
+   "quote_links": 685,
+   "whole_ayah_links": 138,
+   "hadiths_linked": 632,
+   "ambiguous_skipped": 66
+  }
+ },
+ {
+  "id": "links.similar-matn",
+  "status": "info",
+  "title_ar": "المتون المتشابهة نصيًا",
+  "summary_ar": "547 زوجًا من الأحاديث تشترك متونها في نصف تتابعات الكلمات الرباعية فأكثر، منها 225 زوجًا بين البخاري ومسلم. هذا تشابه في اللفظ يُعين على المقارنة، وليس حكمًا بأنهما حديث واحد أو تخريجًا.",
+  "details": null,
+  "numbers": {
+   "pairs": 547,
+   "bukhari_muslim_pairs": 225
+  }
+ },
+ {
+  "id": "fiqh.bidaya",
+  "status": "pass",
+  "title_ar": "بداية المجتهد ونهاية المقتصد",
+  "summary_ar": "قُسّم النص على كتبه كما عنونها المؤلف: 73 قسمًا (منها المقدمة)، مع رقم الجزء والصفحة لكل فقرة. علامة ذِكر الأئمة الأربعة في كل فقرة مطابقة لفظية للأسماء، وليست تصنيفًا للأقوال.",
+  "details": null,
+  "numbers": {
+   "kutub": 73
+  }
+ },
+ {
+  "id": "fiqh.positions",
+  "status": "warn",
+  "title_ar": "جدول المذاهب الأربعة",
+  "summary_ar": "جدول أقوال المذاهب الأربعة لكل موضوع فارغ عمدًا: لا يُملأ إلا بنص منقول من كتاب معتمد مع الجزء والصفحة وتحقق إنسان (curation/fiqh-positions.json). إلى أن يُملأ تُعرض فيه الكتب المقترحة ونص بداية المجتهد.",
+  "details": null,
+  "numbers": {}
+ },
+ {
+  "id": "hub.coverage",
+  "status": "pass",
+  "title_ar": "تغطية مركز المعرفة",
+  "summary_ar": "40 موضوعًا تغطي 154 من 154 كتابًا في الصحيحين. كل كتب الصحيحين داخلة في موضوع واحد على الأقل. ",
+  "details": null,
+  "numbers": {
+   "topics": 40,
+   "covered": 154,
+   "kutub": 154
+  }
+ },
+ {
+  "id": "hub.status",
+  "status": "warn",
+  "title_ar": "حالة التحقق في مركز المعرفة",
+  "summary_ar": "حالات الموضوعات: {'suggested': 40}. الربط بين الموضوعات والكتب، وأسماء الكتب المقترحة، كلها من اقتراح الأداة وتحتاج تحققك.",
+  "details": null,
+  "numbers": {
+   "suggested": 40
+  }
+ }
+]
