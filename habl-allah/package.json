@@ -1,0 +1,29 @@
+{
+  "name": "habl-allah",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "حبل الله: أداة ثلاثية الأبعاد تعرض سور القرآن بترتيب النزول وتربطها بالتفسير والسنة والفقه، من مصادر موثقة ومدققة",
+  "scripts": {
+    "data": "python3 -I pipeline/fetch.py && python3 -I pipeline/build.py",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "node scripts/serve.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/amiri": "^5.3.1",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  }
+}

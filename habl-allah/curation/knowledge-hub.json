@@ -1,0 +1,3523 @@
+{
+ "_doc_ar": "مركز المعرفة: كل موضوع في الأداة، وما رُبط به من كتب الصحيحين ومن بداية المجتهد، والكتب المقترحة مرجعًا له. كل ما هنا «مقترح» من الأداة حتى يتحقق منه المستخدم ويغيّر حالته إلى «verified» أو «rejected». الحقل where يملؤه المحقق بموضع البحث (الجزء/الصفحة/الباب).",
+ "_status_values": [
+  "suggested",
+  "verified",
+  "rejected"
+ ],
+ "layers": {
+  "fiqh": "الفقه",
+  "aqidah": "العقيدة",
+  "ilm": "العلم وأصوله",
+  "quran": "القرآن وعلومه",
+  "sirah": "السيرة والتاريخ",
+  "adab": "الآداب والرقائق"
+ },
+ "roles": {
+  "comparative": "فقه مقارن",
+  "hanafi": "المذهب الحنفي",
+  "maliki": "المذهب المالكي",
+  "shafii": "المذهب الشافعي",
+  "hanbali": "المذهب الحنبلي",
+  "ahkam": "أحكام القرآن",
+  "sharh": "شرح الحديث",
+  "tafsir": "تفسير",
+  "sirah": "سيرة",
+  "history": "تاريخ",
+  "adab": "آداب",
+  "rijal": "تراجم الرواة"
+ },
+ "topics": [
+  {
+   "id": "taharah",
+   "title": "الطهارة",
+   "title_from": "صحيح مسلم: كتاب الطهارة",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:4",
+    "bukhari:5",
+    "bukhari:6",
+    "bukhari:7",
+    "muslim:2",
+    "muslim:3"
+   ],
+   "bidaya": [
+    "كتاب الطهارة من الحدث",
+    "كتاب الوضوء",
+    "كتاب الغسل",
+    "كتاب التيمم",
+    "كتاب الطهارة من النجس"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "salah",
+   "title": "الصلاة",
+   "title_from": "صحيح البخاري: كتاب الصلاة",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:8",
+    "bukhari:9",
+    "bukhari:10",
+    "bukhari:20",
+    "bukhari:21",
+    "bukhari:22",
+    "muslim:4",
+    "muslim:5"
+   ],
+   "bidaya": [
+    "كتاب الصلاة",
+    "كتاب الصلاة الثاني"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "jumuah-eid",
+   "title": "الجمعة والعيدان",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:11",
+    "bukhari:13",
+    "muslim:7",
+    "muslim:8"
+   ],
+   "bidaya": [
+    "كتاب الصلاة الثاني"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "safar-khawf",
+   "title": "صلاة المسافر وصلاة الخوف",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:12",
+    "bukhari:18",
+    "muslim:6"
+   ],
+   "bidaya": [
+    "كتاب الصلاة الثاني"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "layl-witr",
+   "title": "قيام الليل والوتر",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:14",
+    "bukhari:19",
+    "muslim:6"
+   ],
+   "bidaya": [
+    "كتاب الصلاة الثاني"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "istisqa-kusuf",
+   "title": "الاستسقاء والكسوف",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:15",
+    "bukhari:16",
+    "muslim:9",
+    "muslim:10"
+   ],
+   "bidaya": [
+    "كتاب الصلاة الثاني"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "sujud-quran",
+   "title": "سجود القرآن",
+   "title_from": "صحيح البخاري: كتاب سجود القرآن",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:17"
+   ],
+   "bidaya": [
+    "كتاب الصلاة الثاني"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "janaiz",
+   "title": "الجنائز",
+   "title_from": "صحيح البخاري: كتاب الجنائز",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:23",
+    "muslim:11"
+   ],
+   "bidaya": [
+    "كتاب أحكام الميت"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "zakah",
+   "title": "الزكاة",
+   "title_from": "صحيح البخاري: كتاب الزكاة",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:24",
+    "muslim:12"
+   ],
+   "bidaya": [
+    "كتاب الزكاة",
+    "كتاب زكاة الفطر"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "siyam",
+   "title": "الصيام والاعتكاف",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:30",
+    "bukhari:31",
+    "bukhari:32",
+    "bukhari:33",
+    "muslim:13",
+    "muslim:14"
+   ],
+   "bidaya": [
+    "كتاب الصيام",
+    "كتاب الصيام الثاني وهو المندوب إليه",
+    "كتاب الاعتكاف"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "hajj",
+   "title": "الحج والعمرة",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:25",
+    "bukhari:26",
+    "bukhari:27",
+    "bukhari:28",
+    "bukhari:29",
+    "muslim:15"
+   ],
+   "bidaya": [
+    "كتاب الحج"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "buyu",
+   "title": "البيوع والمعاملات",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:34",
+    "bukhari:35",
+    "bukhari:36",
+    "bukhari:37",
+    "bukhari:38",
+    "bukhari:39",
+    "bukhari:40",
+    "bukhari:41",
+    "bukhari:42",
+    "bukhari:43",
+    "bukhari:47",
+    "bukhari:48",
+    "muslim:21",
+    "muslim:22"
+   ],
+   "bidaya": [
+    "كتاب البيوع",
+    "كتاب الصرف",
+    "كتاب السلم",
+    "كتاب بيع الخيار",
+    "كتاب بيع المرابحة",
+    "كتاب بيع العرية",
+    "كتاب الإجارات",
+    "كتاب الجعل",
+    "كتاب القراض",
+    "كتاب المساقاة",
+    "كتاب الشركة",
+    "كتاب الشفعة",
+    "كتاب القسمة",
+    "كتاب الرهون",
+    "كتاب الحجر",
+    "كتاب التفليس",
+    "كتاب الكفالة",
+    "كتاب الحوالة",
+    "كتاب الوكالة",
+    "كتاب الوديعة",
+    "كتاب العارية"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "mazalim",
+   "title": "الخصومات والمظالم واللقطة",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:44",
+    "bukhari:45",
+    "bukhari:46",
+    "muslim:31"
+   ],
+   "bidaya": [
+    "كتاب اللقطة",
+    "كتاب الغصب",
+    "كتاب الاستحقاق"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "itq",
+   "title": "العتق",
+   "title_from": "صحيح البخاري: كتاب العتق",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:49",
+    "bukhari:50",
+    "muslim:20"
+   ],
+   "bidaya": [
+    "كتاب العتق",
+    "كتاب الكتابة",
+    "كتاب التدبير",
+    "كتاب أمهات الأولاد"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "hibah",
+   "title": "الهبة",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:51",
+    "muslim:24"
+   ],
+   "bidaya": [
+    "كتاب الهبات"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "shahadat-sulh",
+   "title": "الشهادات والصلح والشروط",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:52",
+    "bukhari:53",
+    "bukhari:54"
+   ],
+   "bidaya": [
+    "كتاب الصلح",
+    "كتاب الأقضية"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "wasaya-faraid",
+   "title": "الوصايا والفرائض",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:55",
+    "bukhari:85",
+    "muslim:23",
+    "muslim:25"
+   ],
+   "bidaya": [
+    "كتاب الوصايا",
+    "كتاب الفرائض"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "jihad",
+   "title": "الجهاد والسير",
+   "title_from": "صحيح البخاري: كتاب الجهاد والسير",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:56",
+    "bukhari:57",
+    "bukhari:58",
+    "muslim:32"
+   ],
+   "bidaya": [
+    "كتاب الجهاد"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "nikah",
+   "title": "النكاح والرضاع",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:67",
+    "muslim:16",
+    "muslim:17"
+   ],
+   "bidaya": [
+    "كتاب النكاح"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "talaq",
+   "title": "الطلاق والنفقات واللعان",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:68",
+    "bukhari:69",
+    "muslim:18",
+    "muslim:19"
+   ],
+   "bidaya": [
+    "كتاب الطلاق",
+    "كتاب الإيلاء",
+    "كتاب الظهار",
+    "كتاب اللعان",
+    "كتاب الإحداد"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "atimah",
+   "title": "الأطعمة والأشربة والذبائح والأضاحي",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:70",
+    "bukhari:71",
+    "bukhari:72",
+    "bukhari:73",
+    "bukhari:74",
+    "muslim:34",
+    "muslim:35",
+    "muslim:36"
+   ],
+   "bidaya": [
+    "كتاب الضحايا",
+    "كتاب الذبائح",
+    "كتاب الصيد",
+    "كتاب العقيعة",
+    "كتاب الأطعمة والأشربة"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "libas",
+   "title": "اللباس والزينة",
+   "title_from": "صحيح مسلم: كتاب اللباس والزينة",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:77",
+    "muslim:37"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "ayman",
+   "title": "الأيمان والنذور",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:83",
+    "bukhari:84",
+    "muslim:26",
+    "muslim:27"
+   ],
+   "bidaya": [
+    "كتاب الأيمان",
+    "كتاب النذور"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "hudud",
+   "title": "الحدود",
+   "title_from": "صحيح البخاري: كتاب الحدود",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:86",
+    "muslim:29"
+   ],
+   "bidaya": [
+    "كتاب في أحكام الزنا",
+    "كتاب القذف",
+    "كتاب السرقة",
+    "كتاب الحرابة"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "diyat",
+   "title": "القصاص والديات",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:87",
+    "muslim:28"
+   ],
+   "bidaya": [
+    "كتاب الجنايات",
+    "كتاب القصاص",
+    "كتاب القصاص في النفوس",
+    "كتاب الجراح",
+    "كتاب الديات في النفوس",
+    "كتاب الديات فيما دون النفس",
+    "كتاب القسامة"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "ahkam",
+   "title": "الأقضية والأحكام والإمارة",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:93",
+    "muslim:30",
+    "muslim:33"
+   ],
+   "bidaya": [
+    "كتاب الأقضية"
+   ],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "riddah",
+   "title": "الردة والإكراه والحيل",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:88",
+    "bukhari:89",
+    "bukhari:90"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "tibb",
+   "title": "المرض والطب",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "fiqh",
+   "kutub": [
+    "bukhari:75",
+    "bukhari:76",
+    "muslim:39"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "comparative",
+     "title": "بداية المجتهد ونهاية المقتصد",
+     "author": "ابن رشد الحفيد",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-bidaya"
+    },
+    {
+     "role": "comparative",
+     "title": "المغني",
+     "author": "ابن قدامة المقدسي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "comparative",
+     "title": "الموسوعة الفقهية الكويتية",
+     "author": "وزارة الأوقاف والشؤون الإسلامية بالكويت",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanafi",
+     "title": "بدائع الصنائع في ترتيب الشرائع",
+     "author": "علاء الدين الكاساني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "maliki",
+     "title": "المدونة الكبرى",
+     "author": "سحنون عن ابن القاسم عن الإمام مالك",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "shafii",
+     "title": "المجموع شرح المهذب",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "hanbali",
+     "title": "كشاف القناع عن متن الإقناع",
+     "author": "منصور بن يونس البهوتي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "ahkam",
+     "title": "الجامع لأحكام القرآن",
+     "author": "محمد بن أحمد القرطبي",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "iman",
+   "title": "الوحي والإيمان",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "aqidah",
+   "kutub": [
+    "bukhari:1",
+    "bukhari:2",
+    "muslim:1"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "tafsir",
+     "title": "تفسير القرآن العظيم",
+     "author": "ابن كثير",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "tafsir",
+     "title": "جامع البيان عن تأويل آي القرآن",
+     "author": "محمد بن جرير الطبري",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "tawhid-qadar",
+   "title": "التوحيد والقدر",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "aqidah",
+   "kutub": [
+    "bukhari:97",
+    "bukhari:82",
+    "muslim:46"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "tafsir",
+     "title": "تفسير القرآن العظيم",
+     "author": "ابن كثير",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "tafsir",
+     "title": "جامع البيان عن تأويل آي القرآن",
+     "author": "محمد بن جرير الطبري",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "ilm",
+   "title": "العلم والاعتصام بالكتاب والسنة",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "ilm",
+   "kutub": [
+    "bukhari:3",
+    "bukhari:95",
+    "bukhari:96",
+    "muslim:0",
+    "muslim:47"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "rijal",
+     "title": "تقريب التهذيب",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "openiti-taqrib"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "quran",
+   "title": "القرآن وتفسيره وفضائله",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "quran",
+   "kutub": [
+    "bukhari:65",
+    "bukhari:66",
+    "muslim:56"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "tafsir",
+     "title": "تفسير القرآن العظيم",
+     "author": "ابن كثير",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "tafsir",
+     "title": "جامع البيان عن تأويل آي القرآن",
+     "author": "محمد بن جرير الطبري",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "khalq-anbiya",
+   "title": "بدء الخلق وأحاديث الأنبياء",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "sirah",
+   "kutub": [
+    "bukhari:59",
+    "bukhari:60"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "tafsir",
+     "title": "تفسير القرآن العظيم",
+     "author": "ابن كثير",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "tafsir",
+     "title": "جامع البيان عن تأويل آي القرآن",
+     "author": "محمد بن جرير الطبري",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "history",
+     "title": "البداية والنهاية",
+     "author": "ابن كثير",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "sirah",
+   "title": "السيرة والمغازي",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "sirah",
+   "kutub": [
+    "bukhari:63",
+    "bukhari:64"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "sirah",
+     "title": "السيرة النبوية",
+     "author": "ابن هشام",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sirah",
+     "title": "زاد المعاد في هدي خير العباد",
+     "author": "ابن قيم الجوزية",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "history",
+     "title": "البداية والنهاية",
+     "author": "ابن كثير",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "manaqib",
+   "title": "المناقب وفضائل الصحابة",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "sirah",
+   "kutub": [
+    "bukhari:61",
+    "bukhari:62",
+    "muslim:43",
+    "muslim:44"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "rijal",
+     "title": "الإصابة في تمييز الصحابة",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "adab",
+   "title": "الأدب والاستئذان والسلام",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "adab",
+   "kutub": [
+    "bukhari:78",
+    "bukhari:79",
+    "muslim:38",
+    "muslim:39",
+    "muslim:40",
+    "muslim:41",
+    "muslim:45"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "adab",
+     "title": "رياض الصالحين",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "adab",
+     "title": "الأدب المفرد",
+     "author": "محمد بن إسماعيل البخاري",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "dua-dhikr",
+   "title": "الدعاء والذكر",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "adab",
+   "kutub": [
+    "bukhari:80",
+    "muslim:48"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "adab",
+     "title": "رياض الصالحين",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "adab",
+     "title": "الأدب المفرد",
+     "author": "محمد بن إسماعيل البخاري",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "raqaiq",
+   "title": "الرقاق والزهد والتوبة",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "adab",
+   "kutub": [
+    "bukhari:81",
+    "bukhari:94",
+    "muslim:49",
+    "muslim:50",
+    "muslim:55"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "adab",
+     "title": "رياض الصالحين",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "adab",
+     "title": "الأدب المفرد",
+     "author": "محمد بن إسماعيل البخاري",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "ruya",
+   "title": "الرؤيا",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "adab",
+   "kutub": [
+    "bukhari:91",
+    "muslim:42"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  },
+  {
+   "id": "fitan-akhirah",
+   "title": "الفتن وأشراط الساعة واليوم الآخر",
+   "title_from": "مركّب من عناوين كتب الصحيحين",
+   "layer": "aqidah",
+   "kutub": [
+    "bukhari:92",
+    "muslim:51",
+    "muslim:52",
+    "muslim:53",
+    "muslim:54"
+   ],
+   "bidaya": [],
+   "books": [
+    {
+     "role": "sharh",
+     "title": "فتح الباري شرح صحيح البخاري",
+     "author": "ابن حجر العسقلاني",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "sharh",
+     "title": "المنهاج شرح صحيح مسلم بن الحجاج",
+     "author": "يحيى بن شرف النووي",
+     "in_tool": false,
+     "where": "",
+     "status": "suggested"
+    },
+    {
+     "role": "tafsir",
+     "title": "تفسير القرآن العظيم",
+     "author": "ابن كثير",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    },
+    {
+     "role": "tafsir",
+     "title": "جامع البيان عن تأويل آي القرآن",
+     "author": "محمد بن جرير الطبري",
+     "in_tool": true,
+     "where": "",
+     "status": "suggested",
+     "source": "qul-tafsir"
+    }
+   ],
+   "status": "suggested",
+   "note": ""
+  }
+ ],
+ "references": {
+  "rijal": [
+   {
+    "role": "rijal",
+    "title": "تقريب التهذيب",
+    "author": "ابن حجر العسقلاني",
+    "in_tool": true,
+    "where": "",
+    "status": "suggested",
+    "source": "openiti-taqrib"
+   },
+   {
+    "role": "rijal",
+    "title": "تهذيب الكمال في أسماء الرجال",
+    "author": "يوسف بن عبد الرحمن المزي",
+    "in_tool": false,
+    "where": "",
+    "status": "suggested"
+   },
+   {
+    "role": "rijal",
+    "title": "سير أعلام النبلاء",
+    "author": "شمس الدين الذهبي",
+    "in_tool": false,
+    "where": "",
+    "status": "suggested"
+   },
+   {
+    "role": "rijal",
+    "title": "الإصابة في تمييز الصحابة",
+    "author": "ابن حجر العسقلاني",
+    "in_tool": false,
+    "where": "",
+    "status": "suggested"
+   }
+  ]
+ }
+}

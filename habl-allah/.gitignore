@@ -1,0 +1,5 @@
+pipeline/.cache/
+node_modules/
+dist/
+*.part
+__pycache__/
