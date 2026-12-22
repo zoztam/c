@@ -9,7 +9,7 @@ import type { Spark, Surah } from "../lib/types";
 export const COLORS = {
   makkah: new THREE.Color("#e3b766"),
   madinah: new THREE.Color("#4fc3b0"),
-  rope: new THREE.Color("#cdb98f"),
+  rope: new THREE.Color("#a08c66"),
   spark: new THREE.Color("#a9cfff"),
   verified: new THREE.Color("#f3d58f"),
   unverified: new THREE.Color("#8f8a7a"),
@@ -37,6 +37,12 @@ const R = 7.2;       // coil radius
 const TURNS = 2.25;  // turns of the coil
 const SAMPLES = 1400;
 
+// The rope is a cord that the pearls are threaded on. Its radius (strand offset + strand) must stay well
+// under the smallest pearl as drawn, or the pearls of the short surahs disappear inside it.
+const STRAND_OFFSET = 0.066, STRAND = 0.044;
+const PEARL_MIN = 0.17, PEARL_SPAN = 0.5; // radius = PEARL_MIN + PEARL_SPAN * sqrt(ayahs / 286)
+const PEARL_BACK = 0.88;                  // pearls outside the open surah's web step back by dimming, hardly by size
+
 function hashAngle(id: string): number {
   let h = 2166136261;
   for (let i = 0; i < id.length; i++) h = Math.imul(h ^ id.charCodeAt(i), 16777619);
@@ -55,6 +61,7 @@ export class RopeScene {
   private surahs: Surah[];
   private byOrder: Surah[];
   private pearls!: THREE.InstancedMesh;
+  private ropeMat!: THREE.MeshStandardMaterial;
   private beads: THREE.InstancedMesh | null = null;
   private beadSurah = 0;
   private sparksMesh: THREE.InstancedMesh | null = null;
@@ -158,7 +165,7 @@ export class RopeScene {
       const u0 = (acc + gap / 2) / total;
       acc += weights[i];
       const u1 = (acc - gap / 2) / total;
-      this.seg.set(s.n, { u0, u1, r: 0.17 + 0.5 * Math.sqrt(s.ayahs / 286) });
+      this.seg.set(s.n, { u0, u1, r: PEARL_MIN + PEARL_SPAN * Math.sqrt(s.ayahs / 286) });
     });
   }
 
@@ -189,7 +196,7 @@ export class RopeScene {
 
   private buildRope() {
     const strandPts: THREE.Vector3[][] = [[], [], []];
-    const N = 2600, twists = 160, rr = 0.13;
+    const N = 4200, twists = 290, rr = STRAND_OFFSET;
     for (let i = 0; i <= N; i++) {
       const u = i / N;
       const p = this.path.getPointAt(u);
@@ -199,10 +206,10 @@ export class RopeScene {
         strandPts[k].push(p.clone().add(f.n.clone().multiplyScalar(Math.cos(ang) * rr)).add(f.b.clone().multiplyScalar(Math.sin(ang) * rr)));
       }
     }
-    const mat = new THREE.MeshStandardMaterial({ color: COLORS.rope, roughness: 0.75, metalness: 0.05, emissive: new THREE.Color("#3a2f1c"), emissiveIntensity: 0.35 });
+    const mat = this.ropeMat = new THREE.MeshStandardMaterial({ color: COLORS.rope, roughness: 0.75, metalness: 0.05, emissive: new THREE.Color("#3a2f1c"), emissiveIntensity: 0.35 });
     for (const pts of strandPts) {
       const curve = new THREE.CatmullRomCurve3(pts);
-      this.scene.add(new THREE.Mesh(new THREE.TubeGeometry(curve, N, 0.085, 6, false), mat));
+      this.scene.add(new THREE.Mesh(new THREE.TubeGeometry(curve, N, STRAND, 6, false), mat));
     }
   }
 
@@ -472,18 +479,21 @@ export class RopeScene {
     const dim = new THREE.Color("#33404d");
     const bg = new THREE.Color("#0d1626");
     const focus = this.selected.s != null;
+    this.ropeMat.color.copy(COLORS.rope).lerp(bg, focus ? 0.22 : 0);
+    this.ropeMat.emissiveIntensity = focus ? 0.25 : 0.35;
     this.surahs.forEach((s, i) => {
       let c = (s.place === "makkah" ? COLORS.makkah : COLORS.madinah).clone();
       if (this.highlight && !this.highlight.has(s.n)) c = dim.clone();
       const isSel = this.selected.s === s.n;
       const isTarget = this.linkTargets.has(s.n);
       // with a surah selected, everything that is not part of its web steps back
-      if (focus && !isSel && !isTarget) c.lerp(bg, 0.62);
+      if (focus && !isSel && !isTarget) c.lerp(bg, 0.42);
       const hov = this.hovered?.kind === "surah" && this.hovered.id === s.n;
       if (hov) c.lerp(new THREE.Color("#ffffff"), 0.45);
       this.pearls.setColorAt(i, c);
       const g = this.seg.get(s.n)!;
-      const sc = isSel ? g.r * 0.35 : hov ? g.r * 1.25 : focus && !isTarget ? g.r * 0.6 : g.r;
+      // the ayah beads stand in for the pearl of the open surah
+      const sc = isSel ? 0.0001 : hov ? g.r * 1.25 : focus && !isTarget ? g.r * PEARL_BACK : g.r;
       this.pearls.setMatrixAt(i, new THREE.Matrix4().compose(this.ayahPoint(s.n, null), new THREE.Quaternion(), new THREE.Vector3(sc, sc, sc)));
     });
     this.pearls.instanceColor!.needsUpdate = true;
