@@ -4,19 +4,24 @@ import { loadManifest } from "../lib/data";
 import type { Source } from "../lib/types";
 import { useStore } from "../lib/store";
 
+/**
+ * Loads something for the given deps. A result is returned only while the deps it was loaded for are
+ * still the current ones, so the text of one ayah, hadith or book can never appear under the heading
+ * of another, not even for one frame.
+ */
 export function useAsync<T>(fn: () => Promise<T>, deps: unknown[]): { data: T | null; error: string | null; loading: boolean } {
-  const [state, setState] = useState<{ data: T | null; error: string | null; loading: boolean }>({ data: null, error: null, loading: true });
+  const [state, setState] = useState<{ deps: unknown[]; data: T | null; error: string | null } | null>(null);
   useEffect(() => {
     let live = true;
-    setState((s) => ({ ...s, loading: true, error: null }));
     fn().then(
-      (data) => live && setState({ data, error: null, loading: false }),
-      (e) => live && setState({ data: null, error: String(e?.message || e), loading: false }),
+      (data) => live && setState({ deps, data, error: null }),
+      (e) => live && setState({ deps, data: null, error: String(e?.message || e) }),
     );
     return () => { live = false; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, deps);
-  return state;
+  const current = state && state.deps.length === deps.length && state.deps.every((d, i) => Object.is(d, deps[i]));
+  return current ? { data: state.data, error: state.error, loading: false } : { data: null, error: null, loading: true };
 }
 
 export const Loading = ({ label = "جارٍ التحميل…" }: { label?: string }) => (

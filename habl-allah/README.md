@@ -62,7 +62,17 @@ The full policy is in [AUDIT_POLICY.md](AUDIT_POLICY.md). The last audit result 
 licence file (the LK authors ask that their paper be cited). KFGQPC permits free use on condition that the Quran text
 is not altered. Details are on the in-app «النصوص المعتمدة» page.
 
-## Run it
+## Use it: one file, double click
+
+`npm run pack` writes `release/Habl-Allah.html` (about 57 MB): the whole tool in a single file, with all the audited
+data and the full text of the five large tafsirs. Double-click it and it opens in the browser. It needs no server,
+no installation and no internet. It is not committed (GitHub limits large files); it needs `npm install` and
+`npm run data` once before packing.
+
+The packer refuses to finish unless every tafsir passage matches the SHA-256 in the audited index and every file read
+back from the finished page is byte-for-byte the one that went in. The app checks the tafsir hashes again on reading.
+
+## Run it from the source
 
 Requirements: Node 18+, Python 3.9+ (standard library only), git.
 

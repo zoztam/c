@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { ar } from "../lib/arabic";
-import { dataUrl, loadManifest, loadReport } from "../lib/data";
+import { download } from "../lib/curation";
+import { dataUrl, EMBEDDED, loadManifest, loadReport, readJson } from "../lib/data";
 import { useStore } from "../lib/store";
 import type { Check } from "../lib/types";
 import { ErrorNote, Loading, useAsync } from "./ui";
@@ -70,7 +71,9 @@ function CheckRow({ c }: { c: Check }) {
       {c.details && (
         <div className="check-actions">
           <button className="link" onClick={() => setOpen(!open)}>{open ? "إخفاء التفاصيل" : "عرض التفاصيل"}</button>
-          <a className="link" href={dataUrl(c.details)} target="_blank" rel="noreferrer">الملف الخام (JSON)</a>
+          {EMBEDDED
+            ? <button className="link" onClick={async () => download(c.details!.split("/").pop()!, await readJson(c.details!))}>الملف الخام (JSON)</button>
+            : <a className="link" href={dataUrl(c.details)} target="_blank" rel="noreferrer">الملف الخام (JSON)</a>}
         </div>
       )}
       {open && c.details && <Details path={c.details} />}
@@ -81,7 +84,7 @@ function CheckRow({ c }: { c: Check }) {
 type Row = Record<string, unknown>;
 
 function Details({ path }: { path: string }) {
-  const d = useAsync<unknown>(() => fetch(dataUrl(path)).then((r) => r.json()), [path]);
+  const d = useAsync<unknown>(() => readJson(path), [path]);
   if (d.error) return <ErrorNote error={d.error} />;
   if (!d.data) return <Loading />;
   const v = d.data;

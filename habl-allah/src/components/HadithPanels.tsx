@@ -212,11 +212,11 @@ export function NarratorPanel({ nkey, label }: { nkey: string; label: string }) 
           {query && <button type="button" className="btn ghost small" onClick={() => { setRefine(""); setQuery(""); }}>إلغاء</button>}
         </form>
         {!cands.data ? <Loading /> : cands.data[0].hits.length === 0 ? (
-          <p className="muted">لم توجد ترجمة يرد هذا الاسم في صدرها{query ? ` مع «${query}»` : ""}.</p>
+          <p className="muted">لم نجد ترجمة يرد هذا الاسم بلفظه في صدرها{query ? ` مع «${query}»` : ""}. هذا لا يعني أن الراوي غير مترجم له: قد يكون في الكتاب بصيغة أخرى من اسمه، فابحث عنه بالبحث العام.</p>
         ) : (
           <>
             <p className="muted small">
-              ترجمات يرد هذا الاسم في صدرها: {ar(cands.data[0].total)}{cands.data[0].total > cands.data[0].hits.length ? `، يُعرض أول ${ar(cands.data[0].hits.length)} — ضيّقها بكلمة من النسب` : ""}.
+              {cands.data[0].reordered ? "ترجمات ترد كلمات هذا الاسم كلها في صدرها لكن بترتيب آخر" : "ترجمات يرد هذا الاسم في صدرها"}: {ar(cands.data[0].total)}{cands.data[0].total > cands.data[0].hits.length ? `، يُعرض أول ${ar(cands.data[0].hits.length)} — ضيّقها بكلمة من النسب` : ""}.
               اضغط «هذا هو» بعد التحقق ليُحفظ الربط في ملف المراجعة.
             </p>
             {cands.data[0].hits.map((i) => {

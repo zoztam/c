@@ -1,8 +1,6 @@
-import { DATA_BASE, loadBidayaIndex } from "./data";
+import { loadBidayaIndex, readJson } from "./data";
 import type { Curation, FiqhPosition, NarratorLink, TopicEdit } from "./store";
 import type { BidayaIndex, BookRef, Hub, Topic } from "./types";
-
-const BASE = DATA_BASE;
 
 /** What is already committed in the repository's curation files (verified by a person). */
 export interface RepoCuration {
@@ -11,11 +9,7 @@ export interface RepoCuration {
   surah_aliases: { aliases: unknown[] };
 }
 
-let repo: Promise<RepoCuration> | null = null;
-export function loadRepoCuration(): Promise<RepoCuration> {
-  if (!repo) repo = fetch(BASE + "hub/curation.json").then((r) => r.json());
-  return repo;
-}
+export const loadRepoCuration = () => readJson<RepoCuration>("hub/curation.json");
 
 /** A topic as the reviewer currently sees it: the tool's suggestion with their edits applied. */
 export function effectiveTopic(t: Topic, c: Curation): Topic {

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { ar } from "../lib/arabic";
 import {
-  dataUrl, loadAyahLinks, loadEditions, loadHadith, loadHadithLinks, loadSurahText, loadTafsir, type TafsirResult,
+  EMBEDDED, loadAyahLinks, loadEditions, loadHadith, loadHadithLinks, loadSurahText, loadTafsir, readJson, type TafsirResult,
 } from "../lib/data";
 import { useStore } from "../lib/store";
 import type { Edition, Surah } from "../lib/types";
@@ -14,6 +14,9 @@ const EDITION_SHORT: Record<string, string> = {
 export const edName = (id: string) => EDITION_SHORT[id] ?? id;
 
 // ------------------------------------------------------------------ surah
+
+/** A comparison is never announced before its report has been read. */
+const NO_REPORT = "لم يُقرأ تقرير المقابلة بعد";
 
 export function SurahPanel({ s, surahs }: { s: number; surahs: Surah[] }) {
   const { go } = useStore();
@@ -110,7 +113,7 @@ export function AyahPanel({ s, a, surahs }: { s: number; a: number; surahs: Sura
   const text = useAsync(() => loadSurahText(s), [s]);
   const eds = useAsync(loadEditions, []);
   const links = useAsync(() => Promise.all([loadAyahLinks(s), loadHadithLinks(s)]), [s]);
-  const xcheck = useAsync(() => fetch(dataUrl("audit/quran-uthmani-crosscheck.json")).then((r) => r.json() as Promise<{ s: number; a: number; kind: string }[]>), []);
+  const xcheck = useAsync(() => readJson<{ s: number; a: number; kind: string }[]>("audit/quran-uthmani-crosscheck.json"), []);
   const [ed, setEd] = useState("muyassar");
   const ayah = text.data?.ayahs.find((x) => x.a === a);
   const diff = xcheck.data?.find((x) => x.s === s && x.a === a);
@@ -147,8 +150,8 @@ export function AyahPanel({ s, a, surahs }: { s: number; a: number; surahs: Sura
         {!ayah ? <Loading /> : <p className="quran ayah-big">{ayah.u}</p>}
         <div className="badges">
           <SourceBadge source="kfgqpc-hafs"
-            tone={diff ? (diff.kind === "letters" ? "warn" : "info") : "ok"}
-            check={diff ? (diff.kind === "letters" ? "في الرسم فرق عن نسخة ثانية — في التقرير" : "يطابق نسخة ثانية حرفًا بحرف (الفرق في فصل كلمة)") : "يطابق نسخة ثانية حرفًا بحرف"} />
+            tone={!xcheck.data ? "info" : diff ? (diff.kind === "letters" ? "warn" : "info") : "ok"}
+            check={!xcheck.data ? NO_REPORT : diff ? (diff.kind === "letters" ? "في الرسم فرق عن نسخة ثانية — في التقرير" : "يطابق نسخة ثانية حرفًا بحرف (الفرق في فصل كلمة)") : "يطابق نسخة ثانية حرفًا بحرف"} />
         </div>
       </div>
 
@@ -162,7 +165,7 @@ export function AyahPanel({ s, a, surahs }: { s: number; a: number; surahs: Sura
             ))}
           </div>
         )}
-        {eds.data && <TafsirView ed={eds.data.find((x) => x.id === ed)!} s={s} a={a} />}
+        {eds.data && <TafsirView key={`${ed}/${s}/${a}`} ed={eds.data.find((x) => x.id === ed)!} s={s} a={a} />}
       </Section>
 
       <Section title="آيات مرتبطة" count={out.length + inn.length}>
@@ -230,7 +233,7 @@ function TafsirView({ ed, s, a }: { ed: Edition; s: number; a: number }) {
   const [r, setR] = useState<TafsirResult | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const muy = useAsync(
-    () => (ed.id === "muyassar" ? fetch(dataUrl("audit/muyassar-crosscheck.json")).then((x) => x.json() as Promise<{ s: number; a: number; ratio: number }[]>) : Promise.resolve(null)),
+    () => (ed.id === "muyassar" ? readJson<{ s: number; a: number; ratio: number }[]>("audit/muyassar-crosscheck.json") : Promise.resolve(null)),
     [ed.id],
   );
   useEffect(() => {
@@ -241,16 +244,16 @@ function TafsirView({ ed, s, a }: { ed: Edition; s: number; a: number }) {
   }, [ed, s, a]);
   const m = muy.data?.find((x) => x.s === s && x.a === a);
   const check = ed.id === "muyassar"
-    ? (m ? (m.ratio >= 0.97 ? `يطابق نسخة QUL بنسبة ${ar(Math.round(m.ratio * 100))}٪` : `يختلف عن نسخة QUL (${ar(Math.round(m.ratio * 100))}٪) — في التقرير`) : "يطابق نسخة QUL تمامًا")
-    : r?.integrity === "verified" ? "نُزّل من المصدر المثبت وطابقت بصمته SHA-256"
+    ? (!muy.data ? NO_REPORT : m ? (m.ratio >= 0.97 ? `يطابق نسخة QUL بنسبة ${ar(Math.round(m.ratio * 100))}٪` : `يختلف عن نسخة QUL (${ar(Math.round(m.ratio * 100))}٪) — في التقرير`) : "يطابق نسخة QUL تمامًا")
+    : r?.integrity === "verified" ? (EMBEDDED ? "محفوظ في هذا الملف وطابقت بصمته SHA-256" : "نُزّل من المصدر المثبت وطابقت بصمته SHA-256")
     : r?.integrity === "local" ? "نسخة محفوظة مع الأداة، مثبتة بالبصمة" : undefined;
   return (
     <div className="tafsir">
       <div className="tafsir-meta">
         <b>{ed.title}</b> <span className="muted">— {ed.author}</span>
       </div>
-      {err && <div className="note note-error">تعذّر تنزيل التفسير من المصدر المثبت ({err}). لا يُعرض نص بديل.</div>}
-      {!r && !err && <Loading label="جارٍ تنزيل التفسير والتحقق من بصمته…" />}
+      {err && <div className="note note-error">{EMBEDDED ? "تعذّر فتح التفسير" : "تعذّر تنزيل التفسير من المصدر المثبت"} ({err}). لا يُعرض نص بديل.</div>}
+      {!r && !err && <Loading label={EMBEDDED ? "جارٍ فتح التفسير والتحقق من بصمته…" : "جارٍ تنزيل التفسير والتحقق من بصمته…"} />}
       {r?.integrity === "absent" && <p className="muted">لا يوجد في هذه النسخة تفسير لهذه الآية. لا نكمل النقص من مصدر آخر.</p>}
       {r?.integrity === "mismatch" && <div className="note note-error">رُفض النص: بصمته لا تطابق البصمة المسجلة عند التدقيق، فقد يكون تغيّر في المصدر. <a href={r.url} target="_blank" rel="noreferrer">المصدر</a></div>}
       {r && r.text && (
@@ -258,7 +261,7 @@ function TafsirView({ ed, s, a }: { ed: Edition; s: number; a: number }) {
           {r.from !== r.to && <p className="group-note">هذا التفسير للآيات {ar(r.from)}–{ar(r.to)} معًا كما في المصدر.</p>}
           <TafsirText text={r.text} />
           <div className="badges">
-            <SourceBadge source={ed.source} check={check} tone={m && m.ratio < 0.97 ? "warn" : "ok"} />
+            <SourceBadge source={ed.source} check={check} tone={ed.id === "muyassar" && !muy.data ? "info" : m && m.ratio < 0.97 ? "warn" : "ok"} />
           </div>
         </>
       )}

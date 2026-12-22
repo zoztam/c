@@ -11,13 +11,31 @@ export const DATA_BASE: string = import.meta.env.DEV ? `${import.meta.env.BASE_U
 const BASE = DATA_BASE;
 const cache = new Map<string, Promise<unknown>>();
 
-function get<T>(path: string): Promise<T> {
+/**
+ * True in the single-file edition (scripts/pack.mjs): every data file sits inside the page as a gzip
+ * block, so the tool opens with a double click and needs neither a server nor the internet.
+ */
+export const EMBEDDED: boolean = import.meta.env.MODE === "single";
+
+async function unpack(path: string): Promise<string> {
+  const el = document.getElementById(`d:${path}`);
+  if (!el) throw new Error(`${path}: غير موجود في الملف`);
+  const bin = atob(el.textContent || "");
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+}
+
+/** Reads one file of the audited data, from the server or from the page itself. */
+export function readJson<T>(path: string): Promise<T> {
   let p = cache.get(path) as Promise<T> | undefined;
   if (!p) {
-    p = fetch(BASE + path).then((r) => {
-      if (!r.ok) throw new Error(`${path}: ${r.status}`);
-      return r.json() as Promise<T>;
-    });
+    p = EMBEDDED
+      ? unpack(path).then((t) => JSON.parse(t) as T)
+      : fetch(BASE + path).then((r) => {
+        if (!r.ok) throw new Error(`${path}: ${r.status}`);
+        return r.json() as Promise<T>;
+      });
     p.catch(() => cache.delete(path));
     cache.set(path, p);
   }
@@ -25,6 +43,7 @@ function get<T>(path: string): Promise<T> {
 }
 
 export const dataUrl = (path: string) => BASE + path;
+const get = readJson;
 
 export const loadManifest = () => get<Manifest>("manifest.json");
 export const loadSurahs = () => get<Surah[]>("quran/surahs.json");
@@ -66,7 +85,7 @@ export interface TafsirResult {
   from: number;
   to: number;
   text: string;
-  /** local: shipped with the site; verified: downloaded and SHA-256 matched; mismatch: refused */
+  /** local: shipped with the site; verified: SHA-256 checked just now and matched; mismatch: refused */
   integrity: "local" | "verified" | "mismatch" | "absent";
   url?: string;
 }
@@ -91,11 +110,14 @@ export async function loadTafsir(ed: Edition, s: number, a: number): Promise<Taf
   let p = remoteCache.get(key);
   if (!p) {
     const url = ed.url!.replace("{s}", String(s)).replace("{a}", String(g[0]));
-    p = fetch(url)
-      .then((r) => {
+    const source: Promise<{ text: string }> = EMBEDDED
+      ? get<Record<string, string>>(`tafsir-full/${ed.id}/${s}.json`).then((x) => ({ text: x[g[0]] ?? "" }))
+      : fetch(url).then((r) => {
         if (!r.ok) throw new Error(String(r.status));
         return r.json() as Promise<{ text: string }>;
-      })
+      });
+    // the hash is checked in both editions: a text that differs by one letter is refused
+    p = source
       .then(async ({ text }) => {
         const h = (await sha256hex(text)).slice(0, 32);
         return h === g[2]

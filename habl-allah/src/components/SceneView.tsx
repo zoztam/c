@@ -19,6 +19,7 @@ export const SceneView = forwardRef<SceneHandle, { surahs: Surah[]; hijra: numbe
   const { view, go, layers, fiqhTopic, curation } = useStore();
   const [tip, setTip] = useState<Tip | null>(null);
   const [sparks, setSparks] = useState<Spark[]>([]);
+  const [no3d, setNo3d] = useState(false);
   const goRef = useRef(go);
   goRef.current = go;
 
@@ -30,7 +31,9 @@ export const SceneView = forwardRef<SceneHandle, { surahs: Surah[]; hijra: numbe
   useEffect(() => {
     if (!host.current) return;
     const bySurah = new Map(surahs.map((s) => [s.n, s]));
-    const sc = new RopeScene(host.current, surahs, hijra, {
+    let sc: RopeScene;
+    try {
+      sc = new RopeScene(host.current, surahs, hijra, {
       hoverSurah: (s, x, y) => {
         if (s == null) return setTip((t) => (t?.k === "s" ? null : t));
         const su = bySurah.get(s)!;
@@ -54,7 +57,12 @@ export const SceneView = forwardRef<SceneHandle, { surahs: Surah[]; hijra: numbe
       clickSurah: (s) => goRef.current({ kind: "surah", s }),
       clickAyah: (s, a) => goRef.current({ kind: "ayah", s, a }),
       clickSpark: (id) => goRef.current({ kind: "hadith", id }),
-    });
+      });
+    } catch {
+      // no WebGL (old graphics driver, or hardware acceleration switched off): everything else still works
+      setNo3d(true);
+      return;
+    }
     scene.current = sc;
     loadSparks().then((sp) => { setSparks(sp); sc.setSparks(sp); });
     return () => { sc.dispose(); scene.current = null; };
@@ -151,6 +159,12 @@ export const SceneView = forwardRef<SceneHandle, { surahs: Surah[]; hijra: numbe
   return (
     <div className="scene-wrap">
       <div ref={host} className="scene-host" />
+      {no3d && (
+        <div className="no3d note note-info">
+          <b>العرض ثلاثي الأبعاد غير متاح في هذا المتصفح.</b> فعّل «تسريع الأجهزة» (Hardware acceleration) في إعدادات المتصفح ثم أعد فتح الأداة.
+          البحث والسور والتفسير والأحاديث والفقه تعمل كلها بدونه.
+        </div>
+      )}
       {tip && (
         <div className="scene-tip" style={{ left: tip.x, top: tip.y }}>{tip.html}</div>
       )}

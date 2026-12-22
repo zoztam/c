@@ -53,25 +53,31 @@ export async function search(query: string): Promise<SearchResults> {
  * Taqrib entries whose name zone (the words before Ibn Hajar's grading) contains every word of a
  * narrator name, in order. `extra` words (typed by the user to narrow down) may appear anywhere.
  */
-export async function taqribCandidates(name: string, limit = 12, extra = ""): Promise<{ hits: number[]; total: number }> {
-  const clean = (x: string) => norm(x).split(" ").filter((w) => w.length > 1 && w !== "بن" && w !== "ابن");
+export async function taqribCandidates(name: string, limit = 12, extra = ""): Promise<{ hits: number[]; total: number; reordered: boolean }> {
+  // «عبدالله» and «عبد الله» are one name written two ways; both sides are compared in the split form
+  const split = (x: string) => x.replace(/(^| )(عبد|عبيد)(?=ال)/g, "$1$2 ");
+  const clean = (x: string) => split(norm(x)).split(" ").filter((w) => w.length > 1 && w !== "بن" && w !== "ابن");
   const words = clean(name);
   const more = clean(extra);
-  if (!words.length) return { hits: [], total: 0 };
+  if (!words.length) return { hits: [], total: 0, reordered: false };
   const keys = await loadTaqribSearch();
   const same = (x: string, w: string) => x === w || x === "ال" + w || w === "ال" + x;
   const scored: [number, number][] = [];
+  const loose: [number, number][] = []; // every word present, in another order: «الحميدي عبد الله بن الزبير»
   keys.forEach((k, i) => {
-    const kw = k.split(" ");
+    const kw = split(k).split(" ");
     let pos = 0, hit = 0;
     for (const w of words) {
       const j = kw.findIndex((x, idx) => idx >= pos && same(x, w));
       if (j >= 0) { hit++; pos = j + 1; }
     }
-    if (hit === words.length && more.every((w) => kw.some((x) => same(x, w) || x.includes(w)))) {
-      scored.push([i, kw.findIndex((x) => same(x, words[0]))]);
-    }
+    const ordered = hit === words.length;
+    if (!ordered && (scored.length || !words.every((w) => kw.some((x) => same(x, w))))) return;
+    if (!more.every((w) => kw.some((x) => same(x, w) || x.includes(w)))) return;
+    (ordered ? scored : loose).push([i, kw.findIndex((x) => same(x, words[0]))]);
   });
-  scored.sort((a, b) => a[1] - b[1] || a[0] - b[0]);
-  return { hits: scored.slice(0, limit).map(([i]) => i), total: scored.length };
+  const reordered = !scored.length && loose.length > 0;
+  const list = reordered ? loose : scored;
+  list.sort((a, b) => a[1] - b[1] || a[0] - b[0]);
+  return { hits: list.slice(0, limit).map(([i]) => i), total: list.length, reordered };
 }

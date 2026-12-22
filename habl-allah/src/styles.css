@@ -88,6 +88,7 @@ h2, h3, h4, h5 { margin: 0; font-weight: 600; }
 .scene-wrap { position: absolute; inset: 0; transition: inset .3s ease; }
 .app.with-panel .scene-wrap { inset-inline-start: var(--panel-w); }
 .scene-host { position: absolute; inset: 0; }
+.no3d { position: absolute; top: 90px; inset-inline: 24px; max-width: 560px; margin: 0 auto; z-index: 5; }
 .scene-host canvas { display: block; touch-action: none; }
 /* CSS2DRenderer positions labels from the left edge: the layer itself must be LTR */
 .scene-labels { position: absolute; inset: 0; pointer-events: none; direction: ltr; }

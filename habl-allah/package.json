@@ -9,6 +9,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "node scripts/serve.mjs",
+    "pack": "tsc --noEmit && node scripts/pack.mjs",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
